@@ -56,6 +56,9 @@ ul.fontes{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template
 ul.fontes a{display:block;background:#fff;border-radius:10px;padding:12px 16px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.1)}
 ul.fontes a:hover{background:var(--verde-claro)}
 
+.card-link{display:block;text-decoration:none;color:inherit}
+.card-link:hover{outline:3px solid var(--laranja)}
+  
 footer{background:var(--verde-esc);color:#fff;text-align:center;padding:28px 16px;font-size:.9rem}
 footer p{margin:4px 0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -172,7 +175,7 @@ const AREAS = [
   { icone:"🥗", titulo:"Alimentação Saudável", texto:"Hábitos alimentares para melhor qualidade de vida." },
   { icone:"🏃", titulo:"Atividade Física", texto:"Movimente-se para viver melhor." },
   { icone:"🧼", titulo:"Higiene e Autocuidado", texto:"Práticas simples que fazem diferença na saúde." },
-  { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet." },
+  { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet.", link:"saude-digital.html" },
   { icone:"📚", titulo:"Educação em Saúde", texto:"Conteúdos educativos para toda a comunidade." }
 ];
 
@@ -194,7 +197,12 @@ const CONTATO = [
 /* =====================  FIM DA ÁREA DE EDIÇÃO  ===================== */
 
 const $ = id => document.getElementById(id);
-const cartao = i => `<div class="card"><div class="icone" aria-hidden="true">${i.icone}</div><h3>${i.titulo}</h3><p>${i.texto}</p></div>`;
+const cartao = i => {
+  const miolo = `<div class="icone"aria
+  return i.link
+    ? `<a class="card card-link" href="$
+    : `<div class="card">${miolo}</div>`
+};
 
 $("lista-servicos").innerHTML = SERVICOS.map(cartao).join("");
 $("lista-areas").innerHTML = AREAS.map(cartao).join("");
