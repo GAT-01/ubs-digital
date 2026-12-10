@@ -198,9 +198,9 @@ const CONTATO = [
 
 const $ = id => document.getElementById(id);
 const cartao = i => {
-  const miolo = `<div class="icone"aria
+  const miolo = `<div class="icone" aria-hidden="true">${i.icone}</div><h3>${i.titulo}</h3><p>${i.texto}</p>`;
   return i.link
-    ? `<a class="card card-link" href="$
+    ? `<a class="card card-link" href="${i.link}">${miolo}</a>`
     : `<div class="card">${miolo}</div>`
 };
 
