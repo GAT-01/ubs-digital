@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UBS Digital | + Saúde para a Comunidade</title>
+<meta name="description" content="Site informativo e educativo da UBS Digital (PET-Saúde Digital): serviços, campanhas e orientações em saúde para a comunidade.">
+<style>
+:root{
+  --verde:#0f766e; --verde-esc:#115e59; --verde-claro:#e6f7f4;
+  --laranja:#c2410c; --laranja-claro:#fb923c;
+  --texto:#1f2937; --fundo:#f8fafa; --branco:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.55}
+a{color:var(--verde)}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* Cabeçalho */
+header{background:var(--verde);color:#fff;position:sticky;top:0;z-index:10}
+header .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:10px;padding-bottom:10px}
+.marca{font-size:1.25rem;font-weight:800;line-height:1.1}
+.marca small{display:block;font-size:.75rem;font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:6px 2px}
+nav a:hover{text-decoration:underline}
+
+/* Hero */
+.hero{background:linear-gradient(rgba(15,118,110,.92),rgba(17,94,89,.95));color:#fff;text-align:center;padding:48px 0 40px}
+.hero h1{margin:0 0 12px;font-size:clamp(1.8rem,5vw,2.8rem);color:#fed7aa}
+.hero p{max-width:620px;margin:0 auto 24px;font-size:1.05rem}
+.mes{display:inline-block;background:#fff;color:var(--texto);border-radius:12px;padding:16px 28px;min-width:220px}
+.mes span{display:block;font-size:.85rem;color:#4b5563}
+.mes strong{display:block;font-size:1.6rem;color:var(--laranja)}
+.mes em{font-style:normal;font-size:.9rem}
+
+/* Seções */
+section{padding:40px 0}
+section:nth-of-type(even){background:var(--verde-claro)}
+h2{color:var(--laranja);font-size:1.6rem;margin:0 0 20px;text-align:center}
+h3{margin:0 0 6px;color:var(--verde)}
+.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--branco);border-radius:12px;padding:18px;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.card .icone{font-size:2rem;line-height:1}
+.card p{margin:0;font-size:.92rem}
+.sub{margin:32px 0 12px;text-align:center;color:var(--verde-esc);font-size:1.2rem}
+.chips{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.chip{background:#fff;border-radius:10px;padding:12px;text-align:center;font-weight:600;font-size:.9rem;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.chip.atual{outline:3px solid var(--laranja)}
+.aviso{border-left:5px solid var(--laranja)}
+.aviso small{color:#4b5563}
+.alerta{background:#fff7ed;border-left:5px solid var(--laranja);border-radius:8px;padding:14px 18px;margin-top:24px}
+ul.fontes{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+ul.fontes a{display:block;background:#fff;border-radius:10px;padding:12px 16px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+ul.fontes a:hover{background:var(--verde-claro)}
+
+footer{background:var(--verde-esc);color:#fff;text-align:center;padding:28px 16px;font-size:.9rem}
+footer p{margin:4px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="marca">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></div>
+    <nav aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#campanhas">Campanhas</a>
+      <a href="#informacoes">Informações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="container">
+      <h1>Bem-vindo à UBS Digital</h1>
+      <p>Um espaço de informação, educação e promoção da saúde, aproximando a Unidade Básica de Saúde da comunidade.</p>
+      <div class="mes" id="mes-atual" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="grade" id="lista-servicos"></div>
+    </div>
+  </section>
+
+  <section id="campanhas">
+    <div class="container">
+      <h2>Campanhas</h2>
+      <h3 class="sub">Avisos da UBS</h3>
+      <div class="grade" id="lista-avisos"></div>
+      <h3 class="sub">Meses Temáticos</h3>
+      <div class="chips" id="lista-meses"></div>
+    </div>
+  </section>
+
+  <section id="informacoes">
+    <div class="container">
+      <h2>Informações em Saúde</h2>
+      <div class="grade" id="lista-areas"></div>
+      <h3 class="sub">Fontes Confiáveis de Informação</h3>
+      <ul class="fontes" id="lista-fontes"></ul>
+      <div class="alerta">
+        <strong>Dicas para evitar Fake News em Saúde</strong><br>
+        Consulte sempre fontes oficiais antes de compartilhar informações.
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <h2>Contato</h2>
+      <div class="grade" id="lista-contato"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>UBS DIGITAL: + SAÚDE PARA A COMUNIDADE!</strong></p>
+  <p>Plataforma educativa para promoção da saúde, conscientização e divulgação de serviços da Atenção Primária.</p>
+  <p>Desenvolvido pelo PET-Saúde Digital</p>
+  <p>© <span id="ano"></span> - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+/* =====================================================================
+   CONTEÚDO DO SITE — É AQUI QUE VOCÊS EDITAM.
+   Regras: mantenha as aspas, as vírgulas e as chaves { }.
+   Para adicionar um item, copie uma linha inteira e altere os textos.
+   Para remover, apague a linha inteira.
+   ===================================================================== */
+
+const SERVICOS = [
+  { icone:"💉", titulo:"Vacinação", texto:"Calendário vacinal, campanhas e orientações." },
+  { icone:"🧒", titulo:"Saúde da Criança", texto:"Desenvolvimento infantil e cuidados preventivos." },
+  { icone:"👩", titulo:"Saúde da Mulher", texto:"Prevenção, cuidado e promoção da saúde feminina." },
+  { icone:"🤰", titulo:"Gestantes", texto:"Acompanhamento e orientações para o pré-natal." },
+  { icone:"🩸", titulo:"Diabetes", texto:"Orientações para autocuidado e qualidade de vida." },
+  { icone:"❤️", titulo:"Hipertensão", texto:"Informações, acompanhamento e prevenção." },
+  { icone:"👵", titulo:"Saúde do Idoso", texto:"Cuidados preventivos, acompanhamento e qualidade de vida." }
+];
+
+/* Avisos da UBS: os mais novos primeiro. Se não houver avisos, deixe a lista vazia: [] */
+const AVISOS = [
+  { titulo:"Exemplo de aviso", data:"01/01/2026", texto:"Substitua este texto por campanhas, horários, eventos ou comunicados importantes." }
+];
+
+/* Meses temáticos: mes = número do mês (1 a 12). O site destaca o mês atual sozinho. */
+const MESES = [
+  { mes:1,  nome:"Janeiro Branco",   tema:"Quem cuida da mente, cuida da vida." },
+  { mes:3,  nome:"Março Lilás",      tema:"" },
+  { mes:4,  nome:"Abril Verde",      tema:"" },
+  { mes:5,  nome:"Maio Amarelo",     tema:"" },
+  { mes:6,  nome:"Junho Vermelho",   tema:"" },
+  { mes:8,  nome:"Agosto Dourado",   tema:"" },
+  { mes:9,  nome:"Setembro Amarelo", tema:"" },
+  { mes:10, nome:"Outubro Rosa",     tema:"" },
+  { mes:11, nome:"Novembro Azul",    tema:"" },
+  { mes:12, nome:"Dezembro Vermelho",tema:"" }
+];
+
+const AREAS = [
+  { icone:"🥗", titulo:"Alimentação Saudável", texto:"Hábitos alimentares para melhor qualidade de vida." },
+  { icone:"🏃", titulo:"Atividade Física", texto:"Movimente-se para viver melhor." },
+  { icone:"🧼", titulo:"Higiene e Autocuidado", texto:"Práticas simples que fazem diferença na saúde." },
+  { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet." },
+  { icone:"📚", titulo:"Educação em Saúde", texto:"Conteúdos educativos para toda a comunidade." }
+];
+
+const FONTES = [
+  { nome:"Ministério da Saúde", link:"https://www.gov.br/saude" },
+  { nome:"FIOCRUZ", link:"https://portal.fiocruz.br" },
+  { nome:"INCA", link:"https://www.gov.br/inca" },
+  { nome:"OPAS", link:"https://www.paho.org/pt" },
+  { nome:"OMS", link:"https://www.who.int/pt" }
+];
+
+/* Preencham com os dados reais da UBS. */
+const CONTATO = [
+  { icone:"📍", titulo:"Endereço", texto:"(preencher)" },
+  { icone:"🕗", titulo:"Horário de funcionamento", texto:"(preencher)" },
+  { icone:"📞", titulo:"Telefone", texto:"(preencher)" }
+];
+
+/* =====================  FIM DA ÁREA DE EDIÇÃO  ===================== */
+
+const $ = id => document.getElementById(id);
+const cartao = i => `<div class="card"><div class="icone" aria-hidden="true">${i.icone}</div><h3>${i.titulo}</h3><p>${i.texto}</p></div>`;
+
+$("lista-servicos").innerHTML = SERVICOS.map(cartao).join("");
+$("lista-areas").innerHTML = AREAS.map(cartao).join("");
+$("lista-contato").innerHTML = CONTATO.map(cartao).join("");
+
+$("lista-avisos").innerHTML = AVISOS.length
+  ? AVISOS.map(a => `<div class="card aviso"><h3>${a.titulo}</h3><small>${a.data}</small><p>${a.texto}</p></div>`).join("")
+  : `<div class="card"><p>Nenhum aviso no momento.</p></div>`;
+
+$("lista-fontes").innerHTML = FONTES.map(f =>
+  `<li><a href="${f.link}" target="_blank" rel="noopener noreferrer">${f.nome}</a></li>`).join("");
+
+const mesAtual = new Date().getMonth() + 1;
+$("lista-meses").innerHTML = MESES.map(m =>
+  `<div class="chip${m.mes === mesAtual ? " atual" : ""}">${m.nome}</div>`).join("");
+
+const tema = MESES.find(m => m.mes === mesAtual);
+$("mes-atual").innerHTML = tema
+  ? `<span>Mês Temático</span><strong>${tema.nome}</strong>${tema.tema ? `<em>${tema.tema}</em>` : ""}`
+  : `<span>Mês Temático</span><strong>Cuide da sua saúde</strong><em>Confira os serviços da UBS</em>`;
+
+$("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
