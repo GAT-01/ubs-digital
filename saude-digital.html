@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saúde Digital | UBS Digital</title>
+<meta name="description" content="Conteúdos mensais de Saúde Digital da UBS Digital: cuidados com a internet, serviços digitais do SUS, cartilhas educativas e dicas sobre aplicativos de saúde.">
+<style>
+:root{
+  --verde:#1e3a8a; --verde-esc:#172554; --verde-claro:#e0f2fe;
+  --laranja:#c2410c;
+  --texto:#1f2937; --fundo:#f8fafa;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.55}
+a{color:var(--verde)}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+header{background:var(--verde);color:#fff}
+header .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:10px;padding-bottom:10px}
+.marca{font-size:1.25rem;font-weight:800;line-height:1.1;color:#fff;text-decoration:none}
+.marca small{display:block;font-size:.75rem;font-weight:400}
+.voltar{color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;padding:6px 2px}
+.voltar:hover{text-decoration:underline}
+
+.topo{background:var(--verde-esc);color:#fff;text-align:center;padding:36px 0}
+.topo h1{margin:0 0 10px;font-size:clamp(1.6rem,5vw,2.4rem);color:#fed7aa}
+.topo p{max-width:640px;margin:0 auto}
+
+main{padding:32px 0 48px;background:var(--verde-claro)}
+.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.bloco{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.bloco.atual{outline:3px solid var(--laranja)}
+.bloco h2{margin:0 0 12px;font-size:1.2rem;color:var(--laranja)}
+.selo{display:inline-block;margin-left:8px;font-size:.7rem;font-weight:700;background:var(--laranja);color:#fff;border-radius:10px;padding:2px 8px;vertical-align:middle}
+.bloco ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.bloco a,.bloco span.vazio{display:block;border-radius:8px;padding:10px 12px;font-size:.92rem;font-weight:600}
+.bloco a{background:var(--verde-claro);text-decoration:none}
+.bloco a:hover{background:#bae6fd}
+.bloco span.vazio{background:#f3f4f6;color:#6b7280;font-weight:400}
+
+footer{background:var(--verde-esc);color:#fff;text-align:center;padding:24px 16px;font-size:.9rem}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="marca" href="index.html">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></a>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+  </div>
+</header>
+
+<div class="topo">
+  <div class="container">
+    <h1>💻 Saúde Digital</h1>
+    <p>Todo mês, novos conteúdos para você usar a internet e os serviços digitais de saúde com segurança.</p>
+  </div>
+</div>
+
+<main>
+  <div class="container">
+    <div class="grade" id="meses"></div>
+  </div>
+</main>
+
+<footer>
+  <p><strong>UBS DIGITAL: + SAÚDE PARA A COMUNIDADE!</strong></p>
+  <p>Desenvolvido pelo PET-Saúde Digital</p>
+  <p>© <span id="ano"></span> - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+/* =====================================================================
+   CONTEÚDO DA PÁGINA — É AQUI QUE VOCÊS EDITAM.
+   Para cada mês, coloque entre as aspas o endereço (link) do conteúdo:
+     - arquivo enviado ao repositório, ex.: "conteudos/janeiro-cartilha.pdf"
+     - ou página da internet, ex.: "https://www.gov.br/saude"
+   Deixou as aspas vazias ""? O item aparece como "Em breve", sem link.
+   Mantenha as aspas, as vírgulas e as chaves { }.
+   ===================================================================== */
+
+const CONTEUDO = [
+  { mes:"Janeiro",   internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Fevereiro", internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Março",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Abril",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Maio",      internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Junho",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Julho",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Agosto",    internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Setembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Outubro",   internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Novembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" },
+  { mes:"Dezembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" }
+];
+
+/* Nomes dos 4 itens de cada bloco (se quiserem, podem trocar o texto). */
+const ITENS = [
+  { campo:"internet",    nome:"Cuidados com a internet" },
+  { campo:"sus",         nome:"Serviços digitais do SUS" },
+  { campo:"cartilhas",   nome:"Cartilhas educativas" },
+  { campo:"aplicativos", nome:"Dicas e cuidados com aplicativos de saúde" }
+];
+
+/* =====================  FIM DA ÁREA DE EDIÇÃO  ===================== */
+
+const mesAtual = new Date().getMonth();
+
+document.getElementById("meses").innerHTML = CONTEUDO.map((m, i) => {
+  const lista = ITENS.map(it => {
+    const link = m[it.campo];
+    return link
+      ? `<li><a href="${link}" target="_blank" rel="noopener noreferrer">${it.nome}</a></li>`
+      : `<li><span class="vazio">${it.nome}: em breve</span></li>`;
+  }).join("");
+  const atual = i === mesAtual;
+  return `<section class="bloco${atual ? " atual" : ""}">
+    <h2>${m.mes}${atual ? '<span class="selo">Mês atual</span>' : ""}</h2>
+    <ul>${lista}</ul>
+  </section>`;
+}).join("");
+
+document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
