@@ -29,16 +29,20 @@ header .container{display:flex;flex-wrap:wrap;align-items:center;justify-content
 .topo p{max-width:640px;margin:0 auto}
 
 main{padding:32px 0 48px;background:var(--verde-claro)}
-.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .bloco{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 6px rgba(0,0,0,.1)}
 .bloco.atual{outline:3px solid var(--laranja)}
 .bloco h2{margin:0 0 12px;font-size:1.2rem;color:var(--laranja)}
 .selo{display:inline-block;margin-left:8px;font-size:.7rem;font-weight:700;background:var(--laranja);color:#fff;border-radius:10px;padding:2px 8px;vertical-align:middle}
-.bloco ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.bloco a,.bloco span.vazio{display:block;border-radius:8px;padding:10px 12px;font-size:.92rem;font-weight:600}
-.bloco a{background:var(--verde-claro);text-decoration:none}
-.bloco a:hover{background:#bae6fd}
-.bloco span.vazio{background:#f3f4f6;color:#6b7280;font-weight:400}
+.item{margin-bottom:10px}
+.item:last-child{margin-bottom:0}
+.item .cat{display:block;font-size:.78rem;color:#4b5563;margin-bottom:3px}
+.item a,.item .vazio{display:block;border-radius:8px;padding:9px 12px;font-size:.92rem}
+.item a{background:var(--verde-claro);text-decoration:none;font-weight:600}
+.item a:hover{background:#bae6fd}
+.item a + a{margin-top:6px}
+.item .vazio{background:#f3f4f6;color:#6b7280}
+.pdf{display:inline-block;margin-left:6px;font-size:.68rem;font-weight:700;background:var(--verde);color:#fff;border-radius:6px;padding:1px 6px;vertical-align:middle}
 
 footer{background:var(--verde-esc);color:#fff;text-align:center;padding:24px 16px;font-size:.9rem}
 footer p{margin:4px 0}
@@ -72,55 +76,36 @@ footer p{margin:4px 0}
   <p>© <span id="ano"></span> - Todos os direitos reservados.</p>
 </footer>
 
+<!-- Os conteúdos ficam no arquivo conteudos.js (é lá que vocês publicam). -->
+<script src="conteudos.js"></script>
 <script>
-/* =====================================================================
-   CONTEÚDO DA PÁGINA — É AQUI QUE VOCÊS EDITAM.
-   Para cada mês, coloque entre as aspas o endereço (link) do conteúdo:
-     - arquivo enviado ao repositório, ex.: "conteudos/janeiro-cartilha.pdf"
-     - ou página da internet, ex.: "https://www.gov.br/saude"
-   Deixou as aspas vazias ""? O item aparece como "Em breve", sem link.
-   Mantenha as aspas, as vírgulas e as chaves { }.
-   ===================================================================== */
-
-const CONTEUDO = [
-  { mes:"Janeiro",   internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Fevereiro", internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Março",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Abril",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Maio",      internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Junho",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Julho",     internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Agosto",    internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Setembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Outubro",   internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Novembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" },
-  { mes:"Dezembro",  internet:"", sus:"", cartilhas:"", aplicativos:"" }
+const NOMES_MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+const CATEGORIAS = [
+  { chave:"internet",    nome:"Cuidados com a internet" },
+  { chave:"sus",         nome:"Serviços digitais do SUS" },
+  { chave:"cartilhas",   nome:"Cartilhas educativas" },
+  { chave:"aplicativos", nome:"Dicas e cuidados com aplicativos de saúde" }
 ];
 
-/* Nomes dos 4 itens de cada bloco (se quiserem, podem trocar o texto). */
-const ITENS = [
-  { campo:"internet",    nome:"Cuidados com a internet" },
-  { campo:"sus",         nome:"Serviços digitais do SUS" },
-  { campo:"cartilhas",   nome:"Cartilhas educativas" },
-  { campo:"aplicativos", nome:"Dicas e cuidados com aplicativos de saúde" }
-];
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const mesAtual = new Date().getMonth() + 1;
 
-/* =====================  FIM DA ÁREA DE EDIÇÃO  ===================== */
+function linkDo(c){
+  return c.tipo === "pdf"
+    ? `<a href="${esc(c.arquivo)}" target="_blank" rel="noopener">${esc(c.titulo)}<span class="pdf">PDF</span></a>`
+    : `<a href="conteudo.html?id=${encodeURIComponent(c.id)}">${esc(c.titulo)}</a>`;
+}
 
-const mesAtual = new Date().getMonth();
-
-document.getElementById("meses").innerHTML = CONTEUDO.map((m, i) => {
-  const lista = ITENS.map(it => {
-    const link = m[it.campo];
-    return link
-      ? `<li><a href="${link}" target="_blank" rel="noopener noreferrer">${it.nome}</a></li>`
-      : `<li><span class="vazio">${it.nome}: em breve</span></li>`;
+document.getElementById("meses").innerHTML = NOMES_MESES.map((nome, i) => {
+  const mes = i + 1;
+  const itens = CATEGORIAS.map(cat => {
+    const lista = CONTEUDOS.filter(c => c.mes === mes && c.categoria === cat.chave);
+    const corpo = lista.length ? lista.map(linkDo).join("") : `<span class="vazio">Em breve</span>`;
+    return `<div class="item"><span class="cat">${cat.nome}</span>${corpo}</div>`;
   }).join("");
-  const atual = i === mesAtual;
+  const atual = mes === mesAtual;
   return `<section class="bloco${atual ? " atual" : ""}">
-    <h2>${m.mes}${atual ? '<span class="selo">Mês atual</span>' : ""}</h2>
-    <ul>${lista}</ul>
-  </section>`;
+    <h2>${nome}${atual ? '<span class="selo">Mês atual</span>' : ""}</h2>${itens}</section>`;
 }).join("");
 
 document.getElementById("ano").textContent = new Date().getFullYear();
