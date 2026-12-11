@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Área de informação | UBS Digital</title>
+<style>
+:root{
+  --verde:#1e3a8a; --verde-esc:#172554; --verde-claro:#e0f2fe; --azul-sel:#7dd3fc;
+  --laranja:#c2410c;
+  --texto:#1f2937; --fundo:#f8fafa;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.55}
+a{color:var(--verde)}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.container{max-width:900px;margin:0 auto;padding:0 16px}
+
+header{background:var(--verde);color:#fff}
+header .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:10px;padding-bottom:10px;max-width:1100px}
+.marca{font-size:1.25rem;font-weight:800;line-height:1.1;color:#fff;text-decoration:none}
+.marca small{display:block;font-size:.75rem;font-weight:400}
+.voltar{color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;padding:6px 2px}
+.voltar:hover{text-decoration:underline}
+
+.topo{background:var(--verde-esc);color:#fff;text-align:center;padding:32px 0}
+.topo h1{margin:0 0 8px;font-size:clamp(1.6rem,5vw,2.4rem);color:#fed7aa}
+.topo p{max-width:620px;margin:0 auto}
+
+main{padding:24px 0 48px;background:var(--verde-claro);min-height:55vh}
+
+/* Abas dos 12 meses */
+.abas{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));margin-bottom:24px}
+.abas button{font:inherit;font-size:.88rem;font-weight:700;border:0;border-radius:8px;padding:10px 6px;cursor:pointer;background:var(--verde);color:#fff}
+.abas button:hover{background:var(--verde-esc)}
+.abas button[aria-pressed="true"]{background:var(--azul-sel);color:var(--verde-esc)}
+
+/* Bloco do mês */
+.bloco{background:#fff;border-radius:12px;padding:22px 18px;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.bloco h2{margin:0 0 16px;font-size:1.5rem;color:var(--laranja)}
+.selo{display:inline-block;margin-left:10px;font-size:.72rem;font-weight:700;background:var(--laranja);color:#fff;border-radius:10px;padding:2px 9px;vertical-align:middle}
+.botoes{display:grid;gap:10px}
+.botoes a,.botoes .vazio{display:block;border-radius:10px;padding:14px 16px;font-size:1rem}
+.botoes a{background:var(--verde);color:#fff;text-decoration:none;font-weight:600}
+.botoes a:hover{background:var(--verde-esc)}
+.botoes small{display:block;font-weight:400;font-size:.78rem;opacity:.9}
+.botoes .vazio{background:#f3f4f6;color:#6b7280}
+.botoes .vazio strong{display:block;color:#374151}
+.pdf{display:inline-block;margin-left:8px;font-size:.68rem;font-weight:700;background:#fff;color:var(--verde);border-radius:6px;padding:1px 6px;vertical-align:middle}
+
+footer{background:var(--verde-esc);color:#fff;text-align:center;padding:24px 16px;font-size:.9rem}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="marca" href="index.html">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></a>
+    <a class="voltar" href="index.html#informacoes">← Voltar ao início</a>
+  </div>
+</header>
+
+<div class="topo">
+  <div class="container">
+    <h1 id="titulo"></h1>
+    <p id="descricao"></p>
+  </div>
+</div>
+
+<main>
+  <div class="container">
+    <div class="abas" id="abas" role="group" aria-label="Escolha o mês"></div>
+    <section class="bloco" id="bloco" aria-live="polite"></section>
+  </div>
+</main>
+
+<footer>
+  <p><strong>UBS DIGITAL: + SAÚDE PARA A COMUNIDADE!</strong></p>
+  <p>Desenvolvido pelo PET-Saúde Digital</p>
+  <p>© <span id="ano"></span> - Todos os direitos reservados.</p>
+</footer>
+
+<script src="areas.js"></script>
+<script src="conteudos.js"></script>
+<script>
+const NOMES_MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+/* Conteúdos antigos, sem o campo "area", contam como Saúde Digital.
+   Categorias antigas (internet, sus, aplicativos) contam como temática. */
+const areaDe = c => c.area || "saude-digital";
+const ehCartilha = c => c.categoria === "cartilhas" || c.categoria === "cartilha" || c.tipo === "pdf";
+
+const params = new URLSearchParams(location.search);
+const areaId = params.get("area");
+const info = AREAS_INFO[areaId];
+const mesAtual = new Date().getMonth() + 1;
+let mesSel = parseInt(params.get("mes"), 10);
+if (!(mesSel >= 1 && mesSel <= 12)) mesSel = mesAtual;
+
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+if (!info) {
+  document.title = "Área não encontrada | UBS Digital";
+  document.getElementById("titulo").textContent = "Área não encontrada";
+  document.getElementById("bloco").innerHTML = `<p>Essa área não existe. <a href="index.html#informacoes">Voltar ao início</a>.</p>`;
+} else {
+  document.title = info.nome + " | UBS Digital";
+  document.getElementById("titulo").textContent = info.icone + " " + info.nome;
+  document.getElementById("descricao").textContent = info.descricao;
+  desenhar();
+}
+
+function botao(c, rotulo){
+  const destino = c.tipo === "pdf"
+    ? `href="${esc(c.arquivo)}" target="_blank" rel="noopener"`
+    : `href="conteudo.html?id=${encodeURIComponent(c.id)}"`;
+  return `<a ${destino}><small>${esc(rotulo)}</small>${esc(c.titulo)}${c.tipo === "pdf" ? '<span class="pdf">PDF</span>' : ""}</a>`;
+}
+
+function vazio(nome, detalhe, futuro){
+  return `<span class="vazio"><strong>${esc(nome)}</strong>${detalhe ? `<small>${esc(detalhe)}</small>` : ""}<small>${futuro ? "Em breve" : "Conteúdo a definir"}</small></span>`;
+}
+
+function desenhar(){
+  /* Abas dos 12 meses */
+  const abas = document.getElementById("abas");
+  abas.innerHTML = NOMES_MESES.map((n, i) =>
+    `<button type="button" data-mes="${i + 1}" aria-pressed="${i + 1 === mesSel}" aria-label="${n}">${n}</button>`).join("");
+  abas.querySelectorAll("button").forEach(b => b.onclick = () => {
+    mesSel = parseInt(b.dataset.mes, 10);
+    history.replaceState(null, "", `?area=${encodeURIComponent(areaId)}&mes=${mesSel}`);
+    desenhar();
+  });
+
+  /* Conteúdos do mês escolhido */
+  const doMes = CONTEUDOS.filter(c => areaDe(c) === areaId && c.mes === mesSel);
+  const cartilhas = doMes.filter(ehCartilha);
+  const tematicas = doMes.filter(c => !ehCartilha(c));
+  const futuro = mesSel > mesAtual;
+  const html = [];
+
+  if (info.tematicas) {
+    /* Área com temáticas fixas: um botão por temática */
+    info.tematicas.forEach(t => {
+      const lista = tematicas.filter(c => c.categoria === t.chave);
+      if (lista.length) lista.forEach(c => html.push(botao(c, t.nome)));
+      else html.push(vazio(t.nome, t.detalhe, futuro));
+    });
+    /* Conteúdos cuja categoria não bate com nenhuma temática continuam visíveis */
+    const chaves = info.tematicas.map(t => t.chave);
+    tematicas.filter(c => !chaves.includes(c.categoria)).forEach(c => html.push(botao(c, "Temática")));
+  } else {
+    /* Área sem temáticas definidas: 3 botões genéricos */
+    tematicas.forEach(c => html.push(botao(c, "Temática")));
+    for (let i = tematicas.length; i < 3; i++) html.push(vazio("Temática a definir", "", futuro));
+  }
+
+  if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, "Cartilha Educativa")));
+  else html.push(vazio("Cartilha Educativa", "", futuro));
+
+  document.getElementById("bloco").innerHTML =
+    `<h2>${NOMES_MESES[mesSel - 1]}${mesSel === mesAtual ? '<span class="selo">Mês atual</span>' : ""}</h2>
+     <div class="botoes">${html.join("")}</div>`;
+}
+</script>
+</body>
+</html>
