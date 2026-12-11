@@ -39,6 +39,15 @@ footer p{margin:4px 0}
 </style>
 </head>
 <body>
+<script>
+/* Diagnóstico: se algo falhar em qualquer script, o erro aparece na tela. */
+window.addEventListener("error", function(e){
+  var d = document.createElement("div");
+  d.style.cssText = "background:#fff3cd;color:#000;padding:12px;margin:12px;border:2px solid #c2410c;font:14px monospace;word-break:break-word";
+  d.textContent = "ERRO: " + e.message + " | arquivo: " + String(e.filename || "").split("/").pop() + " | linha: " + e.lineno;
+  document.body.insertBefore(d, document.body.firstChild);
+});
+</script>
 
 <header>
   <div class="container">
@@ -110,4 +119,5 @@ if (!c) {
 </script>
 </body>
 </html>
+
 
