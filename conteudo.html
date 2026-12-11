@@ -61,6 +61,20 @@ footer p{margin:4px 0}
 <script src="areas.js"></script>
 <script src="conteudos.js"></script>
 <script>
+/* Verificação: avisa na tela se algum arquivo de apoio não carregou. */
+(function(){
+  const faltando = [];
+  if (typeof AREAS_INFO === "undefined") faltando.push("areas.js");
+  if (typeof CONTEUDOS === "undefined") faltando.push("conteudos.js");
+  if (faltando.length) {
+    document.querySelector("main").innerHTML =
+      '<div class="container"><p><strong>Não foi possível carregar: ' + faltando.join(" e ") +
+      '.</strong></p><p>Confira se o arquivo existe na raiz do repositório, se o nome está exato e se não há erro de digitação dentro dele.</p></div>';
+    throw new Error("Arquivo(s) não carregado(s): " + faltando.join(", "));
+  }
+})();
+</script>
+<script>
 const NOMES_MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
 const areaDe = c => c.area || "saude-digital";
 const ehCartilha = c => c.categoria === "cartilhas" || c.categoria === "cartilha" || c.tipo === "pdf";
@@ -96,3 +110,4 @@ if (!c) {
 </script>
 </body>
 </html>
+
