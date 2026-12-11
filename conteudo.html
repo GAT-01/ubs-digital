@@ -43,7 +43,7 @@ footer p{margin:4px 0}
 <header>
   <div class="container">
     <a class="marca" href="index.html">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></a>
-    <a class="voltar" href="saude-digital.html">← Voltar para Saúde Digital</a>
+    <a class="voltar" id="voltar" href="index.html">← Voltar ao início</a>
   </div>
 </header>
 
@@ -58,15 +58,12 @@ footer p{margin:4px 0}
   <p>Desenvolvido pelo PET-Saúde Digital</p>
 </footer>
 
+<script src="areas.js"></script>
 <script src="conteudos.js"></script>
 <script>
 const NOMES_MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
-const NOMES_CAT = {
-  internet:"Cuidados com a internet",
-  sus:"Serviços digitais do SUS",
-  cartilhas:"Cartilhas educativas",
-  aplicativos:"Dicas e cuidados com aplicativos de saúde"
-};
+const areaDe = c => c.area || "saude-digital";
+const ehCartilha = c => c.categoria === "cartilhas" || c.categoria === "cartilha" || c.tipo === "pdf";
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
 const id = new URLSearchParams(location.search).get("id");
@@ -75,9 +72,13 @@ const alvo = document.getElementById("conteudo");
 
 if (!c) {
   document.title = "Conteúdo não encontrado | UBS Digital";
-  alvo.innerHTML = `<h1>Conteúdo não encontrado</h1><p>Esse conteúdo não existe ou foi removido. <a href="saude-digital.html">Voltar para Saúde Digital</a>.</p>`;
+  alvo.innerHTML = `<h1>Conteúdo não encontrado</h1><p>Esse conteúdo não existe ou foi removido. <a href="index.html">Voltar ao início</a>.</p>`;
 } else {
   document.title = c.titulo + " | UBS Digital";
+  const areaInfo = AREAS_INFO[areaDe(c)];
+  const voltar = document.getElementById("voltar");
+  voltar.href = `area.html?area=${encodeURIComponent(areaDe(c))}&mes=${c.mes}`;
+  voltar.textContent = "← Voltar para " + (areaInfo ? areaInfo.nome : "a lista");
   const figura = c.imagem
     ? `<figure><img src="${esc(c.imagem)}" alt="${esc(c.imagemAlt || "")}">${c.imagemFonte ? `<figcaption>Imagem: ${esc(c.imagemFonte)}</figcaption>` : ""}</figure>`
     : "";
@@ -86,7 +87,7 @@ if (!c) {
     ? ` (<a href="${esc(c.linkFonte)}" target="_blank" rel="noopener noreferrer">fonte original</a>)`
     : "";
   alvo.innerHTML = `
-    <p class="rotulo">${NOMES_MESES[c.mes - 1]} · ${NOMES_CAT[c.categoria] || ""}</p>
+    <p class="rotulo">${NOMES_MESES[c.mes - 1]} · ${areaInfo ? areaInfo.nome : ""} · ${ehCartilha(c) ? "Cartilha Educativa" : ((areaInfo && areaInfo.tematicas && areaInfo.tematicas.find(t => t.chave === c.categoria)) || {nome:"Temática"}).nome}</p>
     <h1>${esc(c.titulo)}</h1>
     ${figura}
     ${paragrafos}
