@@ -1,5 +1,3 @@
-areas.js
-
 /* =====================================================================
    ÁREAS DE INFORMAÇÃO EM SAÚDE
    Cada área abre uma página com 12 botões de mês (area.html).
