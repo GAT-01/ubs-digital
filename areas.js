@@ -34,24 +34,30 @@ const AREAS_INFO = {
     ]
   },
    
-  "autocuidado-higiene": { nome:"Autocuidado e Higiene", icone:"🧼", descricao:"Práticas simples que fazem diferença na saúde.",
-      tematicas:[
+  "autocuidado-higiene": {
+     nome:"Autocuidado e Higiene", icone:"🧼",
+     descricao:"Práticas simples que fazem diferença na saúde.",
+     tematicas:[
          { chave:"autocuidado01",     nome:"temática01" },
          { chave:"autocuidado02",     nome:"temática02" },
          { chave:"autocuidado03",     nome:"temática03" }
       ]
    },
 
-  "atividade-fisica":    { nome:"Atividade Física",      icone:"🏃", descricao:"Movimente-se para viver melhor.",
-      tematicas:[
+  "atividade-fisica":  {
+     nome:"Atividade Física",      icone:"🏃",
+     descricao:"Movimente-se para viver melhor.",
+     tematicas:[
          { chave:"fisica01",     nome:"temática04" },
-         { chave:"fisica02",     nome:"temática05 },
+         { chave:"fisica02",     nome:"temática05" },
          { chave:"fisica03",     nome:"temática06" }
       ]
    },
          
-  "alimentacao-saudavel":{ nome:"Alimentação Saudável",  icone:"🥗", descricao:"Hábitos alimentares para melhor qualidade de vida.",
-       tematicas:[
+  "alimentacao-saudavel": {
+     nome:"Alimentação Saudável",  icone:"🥗",
+     descricao:"Hábitos alimentares para melhor qualidade de vida.",
+     tematicas:[
          { chave:"alimentacao01",     nome:"temática07" },
          { chave:"alimentacao02",     nome:"temática08" },
          { chave:"alimentacao03",     nome:"temática09" }
