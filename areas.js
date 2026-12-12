@@ -54,4 +54,3 @@ const AREAS_INFO = {
          { chave:"alimentacao03",     nome:"temática09" }
       ]
 };
-};
