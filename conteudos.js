@@ -167,8 +167,8 @@ const CONTEUDOS = [
    id: "janeiro-alimentacao03",
    area: "alimentacao-saudavel",
    mes: 1,
-   categoria: "alimentacao09",
-   titulo: "Temática03",
+   categoria: "alimentacao03",
+   titulo: "Temática09",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
