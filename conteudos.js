@@ -118,7 +118,7 @@ const CONTEUDOS = [
    categoria: "cartilhas",
    titulo: "TESTE03 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
    tipo: "pdf"
-   arquivo: "canteudos/janeiro-cartilha-saude-digital.pdf",
+   arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 }
 ];
