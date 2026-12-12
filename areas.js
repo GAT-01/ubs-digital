@@ -23,6 +23,7 @@ const AREAS_INFO = {
       { chave:"aplicativos", nome:"Dicas e cuidados com aplicativos de saúde" }
     ]
   },
+   
   "educacao-em-saude": {
     nome:"Educação em Saúde", icone:"📚",
     descricao:"Conteúdos educativos para toda a comunidade.",
@@ -32,7 +33,8 @@ const AREAS_INFO = {
       { chave:"conheca-ubs-sus",    nome:"Conheça a UBS e o SUS", detalhe:"A função dos profissionais e os serviços oferecidos" }
     ]
   },
-  "autocuidado-higiene": { nome:"Autocuidado e Higiene", icone:"🧼", descricao:"Práticas simples que fazem diferença na saúde."
+   
+  "autocuidado-higiene": { nome:"Autocuidado e Higiene", icone:"🧼", descricao:"Práticas simples que fazem diferença na saúde.",
       tematicas:[
          { chave:"autocuidado01",     nome:"temática01" },
          { chave:"autocuidado02",     nome:"temática02" },
@@ -40,17 +42,19 @@ const AREAS_INFO = {
       ]
    },
 
-  "atividade-fisica":    { nome:"Atividade Física",      icone:"🏃", descricao:"Movimente-se para viver melhor."
+  "atividade-fisica":    { nome:"Atividade Física",      icone:"🏃", descricao:"Movimente-se para viver melhor.",
       tematicas:[
          { chave:"fisica01",     nome:"temática04" },
          { chave:"fisica02",     nome:"temática05 },
          { chave:"fisica03",     nome:"temática06" }
       ]
    },
-  "alimentacao-saudavel":{ nome:"Alimentação Saudável",  icone:"🥗", descricao:"Hábitos alimentares para melhor qualidade de vida."
+         
+  "alimentacao-saudavel":{ nome:"Alimentação Saudável",  icone:"🥗", descricao:"Hábitos alimentares para melhor qualidade de vida.",
        tematicas:[
          { chave:"alimentacao01",     nome:"temática07" },
          { chave:"alimentacao02",     nome:"temática08" },
          { chave:"alimentacao03",     nome:"temática09" }
       ]
+   }
 };
