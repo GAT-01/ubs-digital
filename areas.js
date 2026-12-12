@@ -32,7 +32,7 @@ const AREAS_INFO = {
       { chave:"conheca-ubs-sus",    nome:"Conheça a UBS e o SUS", detalhe:"A função dos profissionais e os serviços oferecidos" }
     ]
   },
-  "higiene-autocuidado": { nome:"Higiene e Autocuidado", icone:"🧼", descricao:"Práticas simples que fazem diferença na saúde." },
+  "autocuidado-higiene": { nome:"Autocuidado e Higiene", icone:"🧼", descricao:"Práticas simples que fazem diferença na saúde." },
   "atividade-fisica":    { nome:"Atividade Física",      icone:"🏃", descricao:"Movimente-se para viver melhor." },
   "alimentacao-saudavel":{ nome:"Alimentação Saudável",  icone:"🥗", descricao:"Hábitos alimentares para melhor qualidade de vida." }
 };
