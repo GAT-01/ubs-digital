@@ -49,7 +49,7 @@ const CONTEUDOS = [
     "e use buscadores de forma estratégica, buscando o mesmo tema em diferentes veículos confiáveis."
     ],
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
-    linkFonte: "ceatox.com.br e anahp.com.br",
+    linkFonte: "ceatox.com.br", "e", "anahp.com.br",
     imagem: "",
     imagemAlt: "",
     imagemFonte: ""
@@ -87,9 +87,9 @@ const CONTEUDOS = [
    autor: "NOME DO AUTOR",
    fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
    linkFonte: "CONTEUDO.COM.BR",
-   imagem: " ",
-   imagemAlt: " ",
-   imagemFonte: " "
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
 },
 
 {
@@ -108,9 +108,9 @@ const CONTEUDOS = [
    autor: "NOME DO AUTOR",
    fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
    linkFonte: "CONTEUDO.COM.BR",
-   imagem: " ",
-   imagemAlt: " ",
-   imagemFonte: " "
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
 },
 
 {
