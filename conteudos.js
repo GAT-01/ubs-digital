@@ -40,12 +40,15 @@ const CONTEUDOS = [
     texto: [
     "Para encontrar informações confiáveis em saúde e evitar crenças falsas",
     "é essencial seguir um processo de verificação rigoroso. Aqui estão algumas dicas práticas:",
-      "  • Verifique a fonte: As informações de fontes reconhecidas, como instituições de saúde e profissionais qualificados, são mais confiáveis.",
+      "  • Verifique a fonte: As informações de fontes reconhecidas,"
+          "como instituições de saúde e profissionais qualificados, são mais confiáveis.",
       "   • Considere a data: Informações desatualizadas podem estar incorretas ou incompletas.",
       "   • Citação de estudos: A notícia deve citar estudos científicos confiáveis e referências claras.",
       "   • Tom de notícia: Notícias com tom sensacionalista ou alarmista costumam distorcer fatos.",
-      "   • Vieses e conflitos de interesse: Identifique possíveis vieses ou conflitos de interesse, como anúncios disfarçados de notícia.",
-    "Além disso, consulte fontes oficiais, como o Ministério da Saúde, a Organização Mundial da Saúde (OMS) e instituições acadêmicas,",
+      "   • Vieses e conflitos de interesse: Identifique possíveis vieses ou conflitos de interesse,",
+          "como anúncios disfarçados de notícia.",
+    "Além disso, consulte fontes oficiais, como o Ministério da Saúde,",
+    "a Organização Mundial da Saúde (OMS) e instituições acadêmicas,",
     "e use buscadores de forma estratégica, buscando o mesmo tema em diferentes veículos confiáveis."
     ],
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
