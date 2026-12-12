@@ -49,7 +49,7 @@ const CONTEUDOS = [
     "e use buscadores de forma estratégica, buscando o mesmo tema em diferentes veículos confiáveis."
     ],
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
-    linkFonte: "ceatox.com.br", "e", "anahp.com.br",
+    linkFonte: "ceatox.com.br",
     imagem: "",
     imagemAlt: "",
     imagemFonte: ""
