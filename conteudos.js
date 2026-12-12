@@ -53,7 +53,7 @@ const CONTEUDOS = [
     imagem: "",
     imagemAlt: "",
     imagemFonte: ""
-  }
+  },
 
   // EXEMPLO de cartilha em PDF. Para ativar: envie o PDF ao repositório,
   // apague os "//" do início de cada linha abaixo e ponha uma vírgula
@@ -70,3 +70,60 @@ const CONTEUDOS = [
   // }
 
 ];
+
+{
+   id: "janeiro-sus",
+   area: "saude-digital",
+   mes: 1,
+   categoria: "sus",
+   titulo: "TESTE01 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+      
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: " ",
+   imagemAlt: " ",
+   imagemFonte: " "
+},
+
+{
+   id: "janeiro-aplicativos",
+   area: "saude-digital",
+   mes: 1,
+   categoria: "aplicativos",
+   titulo: "TESTE02 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: " ",
+   imagemAlt: " ",
+   imagemFonte: " "
+},
+
+{
+   id: "janeiro-cartilha",
+   area: "saude-digital",
+   mes: 1,
+   categoria: "cartilhas",
+   titulo: "TESTE03 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   tipo: "pdf"
+   arquivo: "canteudos/janeiro-cartilha-saude-digital.pdf",
+   autor: "PET-SAÚDE DIGITAL: GAT-01"
+}
+
+
+   
+   
