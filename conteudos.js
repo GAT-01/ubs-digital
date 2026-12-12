@@ -143,11 +143,11 @@ const CONTEUDOS = [
   },
 
 {
-     id: "janeiro-alimentacao02",
-     area: "alimentacao-saudavel",
-     mes: 1,
-     categoria: "alimentacao02",
-     titulo: "Temática08",
+   id: "janeiro-alimentacao02",
+   area: "alimentacao-saudavel",
+   mes: 1,
+   categoria: "alimentacao02",
+   titulo: "Temática08",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -194,7 +194,6 @@ const CONTEUDOS = [
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 }
-];
    
 ];
 
