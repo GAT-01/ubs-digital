@@ -69,8 +69,6 @@ const CONTEUDOS = [
   //   autor: "gat-01"
   // }
 
-];
-
 {
    id: "janeiro-sus",
    area: "saude-digital",
@@ -123,7 +121,7 @@ const CONTEUDOS = [
    arquivo: "canteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 }
-
+];
 
    
    
