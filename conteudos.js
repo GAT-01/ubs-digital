@@ -193,8 +193,7 @@ const CONTEUDOS = [
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
-}
-
+},
 
 {
      id: "janeiro-fisica01",
