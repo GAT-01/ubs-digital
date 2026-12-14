@@ -112,7 +112,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-alimentacao-cartilha01",
+   id: "janeiro-alimentacao-cartilha",
    area: "alimentcao-saudavel",
    mes: 1,
    categoria: "cartilhas",
@@ -185,7 +185,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-fisica-cartilha01",
+   id: "janeiro-fisica-cartilha",
    area: "atividade-fisica",
    mes: 1,
    categoria: "cartilhas",
@@ -259,7 +259,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-autocuidado-cartilha01",
+   id: "janeiro-autocuidado-cartilha",
    area: "autocuidado-higiene",
    mes: 1,
    categoria: "cartilhas",
@@ -332,7 +332,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-educacao-cartilha01",
+   id: "janeiro-educacao-cartilha",
    area: "educacao-em-saude",
    mes: 1,
    categoria: "cartilhas",
@@ -406,7 +406,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-sdigital-cartilha01",
+   id: "janeiro-sdigital-cartilha",
    area: "saude-digital",
    mes: 1,
    categoria: "cartilhas",
@@ -414,7 +414,7 @@ const CONTEUDOS = [
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
-},
+}
 
 ];
 
