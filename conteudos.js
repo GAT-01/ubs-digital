@@ -44,8 +44,94 @@
   // }
 
 const CONTEUDOS = [
+   /* MESES TEMÁTICOS - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
+   {
+      id: "janeiro-branco-01",
+      area: "janeiro-branco",
+      categoria: "tema01",
+      titulo: "O que é e qual é a importância da campanha?",
+      texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
 
-  /* EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
+      autor: "NOME DO AUTOR. FONTE: IDENTIFICAÇÃO DOS SITES OU AUTORES",
+      linkFont: "",
+      imagem: "",
+      imagemAlt: "",
+      imagemFonte: ""
+   },
+
+    {
+      id: "janeiro-branco-02",
+      area: "janeiro-branco",
+      categoria: "tema02",
+      titulo: "Sinais de Alerta",
+      texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+
+      autor: "NOME DO AUTOR. FONTE: IDENTIFICAÇÃO DOS SITES OU AUTORES",
+      linkFont: "",
+      imagem: "",
+      imagemAlt: "",
+      imagemFonte: ""
+   },
+
+   {
+      id: "janeiro-branco-03",
+      area: "janeiro-branco",
+      categoria: "tema03",
+      titulo: "Práticas de Cuidado",
+      texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+
+      autor: "NOME DO AUTOR. FONTE: IDENTIFICAÇÃO DOS SITES OU AUTORES",
+      linkFont: "",
+      imagem: "",
+      imagemAlt: "",
+      imagemFonte: ""
+   },
+
+   {
+      id: "janeiro-branco-04",
+      area: "janeiro-branco",
+      categoria: "tema04",
+      titulo: "Como buscar ajuda?",
+      texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+   
+      autor: "NOME DO AUTOR. FONTE: IDENTIFICAÇÃO DOS SITES OU AUTORES",
+      linkFont: "",
+      imagem: "",
+      imagemAlt: "",
+      imagemFonte: ""
+   },
+
+   {
+      id: "janeiro-branco-cartilha",
+      area: "janeiro-branco",
+      categoria: "cartilhas",
+      tipo: "pdf",
+      titulo: "titulo da cartilha",
+      arquivo: "conteudos/janeiro-branco-cartilha.pdf",
+      autor: "PET-Saúde Digital - GAT-01"
+   },
+
+  /* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
   {
      id: "janeiro-alimentacao01",
      area: "alimentacao-saudavel",
