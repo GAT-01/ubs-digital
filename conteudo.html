@@ -68,12 +68,14 @@ window.addEventListener("error", function(e){
 </footer>
 
 <script src="areas.js"></script>
+<script src="campanhas.js"></script>
 <script src="conteudos.js"></script>
 <script>
 /* Verificação: avisa na tela se algum arquivo de apoio não carregou. */
 (function(){
   const faltando = [];
   if (typeof AREAS_INFO === "undefined") faltando.push("areas.js");
+  if (typeof CAMPANHAS_INFO === "undefined") faltando.push("campanhas.js");
   if (typeof CONTEUDOS === "undefined") faltando.push("conteudos.js");
   if (faltando.length) {
     document.querySelector("main").innerHTML =
@@ -98,9 +100,19 @@ if (!c) {
   alvo.innerHTML = `<h1>Conteúdo não encontrado</h1><p>Esse conteúdo não existe ou foi removido. <a href="index.html">Voltar ao início</a>.</p>`;
 } else {
   document.title = c.titulo + " | UBS Digital";
-  const areaInfo = AREAS_INFO[areaDe(c)];
+  const codArea = areaDe(c);
+  const ehCamp = !!CAMPANHAS_INFO[codArea];
+  const areaInfo = ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea];
+  const temas = ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []);
+  const tema = temas.find(t => t.chave === c.categoria);
+  const nomeTema = ehCartilha(c) ? "Cartilha Educativa" : (tema ? tema.nome : "Temática");
+  const rotulo = ehCamp
+    ? (areaInfo.nome + " · " + nomeTema)
+    : ((c.mes ? NOMES_MESES[c.mes - 1] + " · " : "") + (areaInfo ? areaInfo.nome : "") + " · " + nomeTema);
   const voltar = document.getElementById("voltar");
-  voltar.href = `area.html?area=${encodeURIComponent(areaDe(c))}&mes=${c.mes}`;
+  voltar.href = ehCamp
+    ? `campanha.html?c=${encodeURIComponent(codArea)}`
+    : `area.html?area=${encodeURIComponent(codArea)}&mes=${c.mes}`;
   voltar.textContent = "← Voltar para " + (areaInfo ? areaInfo.nome : "a lista");
   const figura = c.imagem
     ? `<figure><img src="${esc(c.imagem)}" alt="${esc(c.imagemAlt || "")}">${c.imagemFonte ? `<figcaption>Imagem: ${esc(c.imagemFonte)}</figcaption>` : ""}</figure>`
@@ -110,7 +122,7 @@ if (!c) {
     ? ` (<a href="${esc(c.linkFonte)}" target="_blank" rel="noopener noreferrer">fonte original</a>)`
     : "";
   alvo.innerHTML = `
-    <p class="rotulo">${NOMES_MESES[c.mes - 1]} · ${areaInfo ? areaInfo.nome : ""} · ${ehCartilha(c) ? "Cartilha Educativa" : ((areaInfo && areaInfo.tematicas && areaInfo.tematicas.find(t => t.chave === c.categoria)) || {nome:"Temática"}).nome}</p>
+    <p class="rotulo">${esc(rotulo)}</p>
     <h1>${esc(c.titulo)}</h1>
     ${figura}
     ${paragrafos}
@@ -119,5 +131,3 @@ if (!c) {
 </script>
 </body>
 </html>
-
-
