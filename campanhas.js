@@ -35,7 +35,7 @@ const CAMPANHAS_INFO = {
    "julho-amarelo":        { nome:"Julho Amarelo",        icone:"💛", mes:7,  descricao:"Prevenção e combate às hepatites virais." },
    "agosto-dourado":       { nome:"Agosto Dourado",       icone:"💛", mes:8,  descricao:"Incentivo ao aleitamento materno." },
    "setembro-amarelo":     { nome:"Setembro Amarelo",     icone:"💛", mes:9,  descricao:"Valorização da vida e prevenção do suicídio." },
-   "outubro-rosa":         { nome:"Outubro Rosa",         icone:"💗", mes:10, descricao:"Prevenção do câncer de mama." },
+   "outubro-rosa":         { nome:"Outubro Rosa",         icone:"🩷", mes:10, descricao:"Prevenção do câncer de mama." },
    "novembro-azul":        { nome:"Novembro Azul",        icone:"💙", mes:11, descricao:"Saúde do homem." },
    "dezembro-vermelho":    { nome:"Dezembro Vermelho",    icone:"❤️", mes:12, descricao:"Prevenção do HIV/aids e de outras ISTs." }
 };
