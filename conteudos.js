@@ -29,6 +29,20 @@
    Não use aspas duplas (") dentro dos textos; use aspas simples (').
    ===================================================================== */
 
+  // EXEMPLO de cartilha em PDF. Para ativar: envie o PDF ao repositório,
+  // apague os "//" do início de cada linha abaixo e ponha uma vírgula
+  // depois do "}" do bloco anterior.
+  //
+  // {
+  //   id: "janeiro-cartilha",
+  //   mes: 1,
+  //   categoria: "cartilhas",
+  //   tipo: "pdf",
+  //   titulo: "Título da cartilha",
+  //   arquivo: "conteudos/janeiro-cartilha.pdf",
+  //   autor: "gat-01"
+  // }
+
 const CONTEUDOS = [
 
   /* EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
@@ -54,20 +68,6 @@ const CONTEUDOS = [
     imagemAlt: "",
     imagemFonte: ""
   },
-
-  // EXEMPLO de cartilha em PDF. Para ativar: envie o PDF ao repositório,
-  // apague os "//" do início de cada linha abaixo e ponha uma vírgula
-  // depois do "}" do bloco anterior.
-  //
-  // {
-  //   id: "janeiro-cartilha",
-  //   mes: 1,
-  //   categoria: "cartilhas",
-  //   tipo: "pdf",
-  //   titulo: "Título da cartilha",
-  //   arquivo: "conteudos/janeiro-cartilha.pdf",
-  //   autor: "gat-01"
-  // }
 
 {
    id: "janeiro-alimentacao02",
@@ -267,7 +267,7 @@ const CONTEUDOS = [
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
-}
+},
 
 {
      id: "janeiro-educacao01",
