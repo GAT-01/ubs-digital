@@ -33,11 +33,11 @@ const CAMPANHAS_INFO = {
    "maio-amarelo":         { nome:"Maio Amarelo",         icone:"💛", mes:5,  descricao:"Segurança no trânsito." },
    "junho-vermelho":       { nome:"Junho Vermelho",       icone:"❤️", mes:6,  descricao:"Doação de sangue." },
    "julho-amarelo":        { nome:"Julho Amarelo",        icone:"💛", mes:7,  descricao:"Prevenção e combate às hepatites virais." },
-   "agosto-dourado":       { nome:"Agosto Dourado",       icone:"🤱", mes:8,  descricao:"Incentivo ao aleitamento materno." },
+   "agosto-dourado":       { nome:"Agosto Dourado",       icone:"💛", mes:8,  descricao:"Incentivo ao aleitamento materno." },
    "setembro-amarelo":     { nome:"Setembro Amarelo",     icone:"💛", mes:9,  descricao:"Valorização da vida e prevenção do suicídio." },
-   "outubro-rosa":         { nome:"Outubro Rosa",         icone:"🎀", mes:10, descricao:"Prevenção do câncer de mama." },
+   "outubro-rosa":         { nome:"Outubro Rosa",         icone:"💗", mes:10, descricao:"Prevenção do câncer de mama." },
    "novembro-azul":        { nome:"Novembro Azul",        icone:"💙", mes:11, descricao:"Saúde do homem." },
-   "dezembro-vermelho":    { nome:"Dezembro Vermelho",    icone:"🎗️", mes:12, descricao:"Prevenção do HIV/aids e de outras ISTs." }
+   "dezembro-vermelho":    { nome:"Dezembro Vermelho",    icone:"❤️", mes:12, descricao:"Prevenção do HIV/aids e de outras ISTs." }
 };
 
 /* Devolve os 4 botões de texto de uma campanha (não precisa mexer). */
