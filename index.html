@@ -225,9 +225,9 @@ $("lista-fontes").innerHTML = FONTES.map(f =>
   `<li><a href="${f.link}" target="_blank" rel="noopener noreferrer">${f.nome}</a></li>`).join("");
 
 const mesAtual = new Date().getMonth() + 1;
-const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().raplace(/\s+/g, "-");
+const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "-");
   $("lista-meses").innerHTML = MESES.map(m =>
-    `<a class="chip${m.mes === mesAtual ? " atual" : ""} href="campanha.html?c=${slug(m.nome)}">${m.nome}</a>`).join("");
+    `<a class="chip${m.mes === mesAtual ? " atual" : ""}" href="campanha.html?c=${slug(m.nome)}">${m.nome}</a>`).join("");
 
 const tema = MESES.find(m => m.mes === mesAtual);
 $("mes-atual").innerHTML = tema
