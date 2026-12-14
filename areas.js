@@ -61,7 +61,7 @@ const AREAS_INFO = {
      tematicas:[
          { chave:"sdigital01",     nome:"tematica13" },
          { chave:"sdigital02",     nome:"tematica14" },
-         { chave:"sdigidal03",     nome:"tematica15" }
+         { chave:"sdigital03",     nome:"tematica15" }
     ]
   }
 
