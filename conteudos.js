@@ -33,11 +33,11 @@ const CONTEUDOS = [
 
   /* EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
   {
-     id: "janeiro-internet",
-     area: "saude-digital",
+     id: "janeiro-alimentacao01",
+     area: "alimentacao-saudavel",
      mes: 1,
-     categoria: "internet",
-     titulo: "COMO CHECAR SE UMA NOTÍCIA DE SAÚDE É CONFIÁVEL",
+     categoria: "alimentacao01",
+     titulo: "Tematica01",
      texto: [
     "Para encontrar informações confiáveis em saúde e evitar crenças falsas",
     "é essencial seguir um processo de verificação rigoroso. Aqui estão algumas dicas práticas:",
@@ -70,84 +70,11 @@ const CONTEUDOS = [
   // }
 
 {
-   id: "janeiro-sus",
-   area: "saude-digital",
-   mes: 1,
-   categoria: "sus",
-   titulo: "TESTE01 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
-   texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-      "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-      "Ao fazer qualquer publicação informe os dados requisitados.",
-   ],
-      
-   autor: "NOME DO AUTOR",
-   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
-   linkFonte: "CONTEUDO.COM.BR",
-   imagem: "",
-   imagemAlt: "",
-   imagemFonte: ""
-},
-
-{
-   id: "janeiro-aplicativos",
-   area: "saude-digital",
-   mes: 1,
-   categoria: "aplicativos",
-   titulo: "TESTE02 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
-   texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-      "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-      "Ao fazer qualquer publicação informe os dados requisitados.",
-   ],
-
-   autor: "NOME DO AUTOR",
-   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
-   linkFonte: "CONTEUDO.COM.BR",
-   imagem: "",
-   imagemAlt: "",
-   imagemFonte: ""
-},
-
-{
-   id: "janeiro-cartilha",
-   area: "saude-digital",
-   mes: 1,
-   categoria: "cartilhas",
-   titulo: "TESTE03 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
-   tipo: "pdf",
-   arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
-   autor: "PET-SAÚDE DIGITAL: GAT-01"
-},
-
-{
-     id: "janeiro-alimentacao01",
-     area: "alimentacao-saudavel",
-     mes: 1,
-     categoria: "alimentacao01",
-     titulo: "Temática07",
-     texto: [
-         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-         "Não deixe os textos de exemplo no ar.",
-         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-         "Ao fazer qualquer publicação informe os dados requisitados.",
-     ],
-   
-    autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
-    linkFonte: "ceatox.com.br",
-    imagem: "",
-    imagemAlt: "",
-    imagemFonte: ""
-  },
-
-{
    id: "janeiro-alimentacao02",
    area: "alimentacao-saudavel",
    mes: 1,
    categoria: "alimentacao02",
-   titulo: "Temática08",
+   titulo: "Tematica02",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -168,7 +95,7 @@ const CONTEUDOS = [
    area: "alimentacao-saudavel",
    mes: 1,
    categoria: "alimentacao03",
-   titulo: "Temática09",
+   titulo: "Tematica03",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -185,11 +112,11 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-alimentacao-cartilha",
-   area: "alimentacao-saudavel",
+   id: "janeiro-alimentacao-cartilha01",
+   area: "alimentcao-saudavel",
    mes: 1,
    categoria: "cartilhas",
-   titulo: "TESTE03 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   titulo: "TESTE01 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
@@ -200,7 +127,7 @@ const CONTEUDOS = [
      area: "atividade-fisica",
      mes: 1,
      categoria: "fisica01",
-     titulo: "Temática04",
+     titulo: "Tematica04",
      texto: [
          "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
          "Não deixe os textos de exemplo no ar.",
@@ -220,7 +147,7 @@ const CONTEUDOS = [
    area: "atividade-fisica",
    mes: 1,
    categoria: "fisica02",
-   titulo: "Temática05",
+   titulo: "Tematica05",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -241,7 +168,7 @@ const CONTEUDOS = [
    area: "atividade-fisica",
    mes: 1,
    categoria: "fisica03",
-   titulo: "Temática06",
+   titulo: "Tematica06",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -258,11 +185,11 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-fisica-cartilha",
+   id: "janeiro-fisica-cartilha01",
    area: "atividade-fisica",
    mes: 1,
    categoria: "cartilhas",
-   titulo: "TESTE04 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   titulo: "TESTE02 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
@@ -274,7 +201,7 @@ const CONTEUDOS = [
      area: "autocuidado-higiene",
      mes: 1,
      categoria: "autocuidado01",
-     titulo: "Temática01",
+     titulo: "Tematica07",
      texto: [
          "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
          "Não deixe os textos de exemplo no ar.",
@@ -294,7 +221,7 @@ const CONTEUDOS = [
    area: "autocuidado-higiene",
    mes: 1,
    categoria: "autocuidado02",
-   titulo: "Temática02",
+   titulo: "Tematica08",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -315,7 +242,7 @@ const CONTEUDOS = [
    area: "autocuidado-higiene",
    mes: 1,
    categoria: "autocuidado03",
-   titulo: "Temática03",
+   titulo: "Tematica09",
    texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -332,16 +259,163 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-autocuidado-cartilha",
+   id: "janeiro-autocuidado-cartilha01",
    area: "autocuidado-higiene",
+   mes: 1,
+   categoria: "cartilhas",
+   titulo: "TESTE03 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   tipo: "pdf",
+   arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
+   autor: "PET-SAÚDE DIGITAL: GAT-01"
+}
+
+{
+     id: "janeiro-educacao01",
+     area: "educacao-em-saude",
+     mes: 1,
+     categoria: "educacao01",
+     titulo: "Tematica10",
+     texto: [
+         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+         "Não deixe os textos de exemplo no ar.",
+         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+         "Ao fazer qualquer publicação informe os dados requisitados.",
+     ],
+   
+    autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
+    linkFonte: "ceatox.com.br",
+    imagem: "",
+    imagemAlt: "",
+    imagemFonte: ""
+  },
+
+{
+   id: "janeiro-educacao02",
+   area: "educacao-em-saude",
+   mes: 1,
+   categoria: "educacao02",
+   titulo: "Tematica11",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+      
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
+},
+
+{
+   id: "janeiro-educacao03",
+   area: "educacao-em-saude",
+   mes: 1,
+   categoria: "educacao03",
+   titulo: "Tematica12",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
+},
+
+{
+   id: "janeiro-educacao-cartilha01",
+   area: "educacao-em-saude",
+   mes: 1,
+   categoria: "cartilhas",
+   titulo: "TESTE04 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
+   tipo: "pdf",
+   arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
+   autor: "PET-SAÚDE DIGITAL: GAT-01"
+},
+
+
+{
+     id: "janeiro-sdigital01",
+     area: "saude-digital",
+     mes: 1,
+     categoria: "educacao01",
+     titulo: "Tematica13",
+     texto: [
+         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+         "Não deixe os textos de exemplo no ar.",
+         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+         "Ao fazer qualquer publicação informe os dados requisitados.",
+     ],
+   
+    autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
+    linkFonte: "ceatox.com.br",
+    imagem: "",
+    imagemAlt: "",
+    imagemFonte: ""
+  },
+
+{
+   id: "janeiro-sdigital02",
+   area: "saude-digital",
+   mes: 1,
+   categoria: "sdigital02",
+   titulo: "Tematica14",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+      
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
+},
+
+{
+   id: "janeiro-sdigital03",
+   area: "saude-digital",
+   mes: 1,
+   categoria: "sdigital03",
+   titulo: "Tematica15",
+   texto: [
+      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
+   ],
+
+   autor: "NOME DO AUTOR",
+   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
+   linkFonte: "CONTEUDO.COM.BR",
+   imagem: "",
+   imagemAlt: "",
+   imagemFonte: ""
+},
+
+{
+   id: "janeiro-sdigital-cartilha01",
+   area: "saude-digital",
    mes: 1,
    categoria: "cartilhas",
    titulo: "TESTE05 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
-}
-   
+},
+
 ];
 
    
