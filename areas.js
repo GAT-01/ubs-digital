@@ -14,53 +14,55 @@
    ===================================================================== */
 
 const AREAS_INFO = {
-  "saude-digital": {
-    nome:"Saúde Digital", icone:"💻",
-    descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
-    tematicas:[
-      { chave:"internet",    nome:"Cuidados com a internet" },
-      { chave:"sus",         nome:"Serviços digitais do SUS" },
-      { chave:"aplicativos", nome:"Dicas e cuidados com aplicativos de saúde" }
-    ]
-  },
+
+      "alimentacao-saudavel": {
+     nome:"Alimentação Saudável",  icone:"🥗",
+     descricao:"Hábitos alimentares para melhor qualidade de vida.",
+     tematicas:[
+         { chave:"alimentacao01",     nome:"tematica01" },
+         { chave:"alimentacao02",     nome:"tematica02" },
+         { chave:"alimentacao03",     nome:"tematica03" }
+      ]
+   },
    
-  "educacao-em-saude": {
-    nome:"Educação em Saúde", icone:"📚",
-    descricao:"Conteúdos educativos para toda a comunidade.",
-    tematicas:[
-      { chave:"mitos-verdades",     nome:"Mitos e Verdades em Saúde" },
-      { chave:"primeiros-socorros", nome:"Primeiros Socorros e Sinais de Alerta" },
-      { chave:"conheca-ubs-sus",    nome:"Conheça a UBS e o SUS", detalhe:"A função dos profissionais e os serviços oferecidos" }
-    ]
-  },
+  "atividade-fisica":  {
+     nome:"Atividade Física",      icone:"🏃",
+     descricao:"Movimente-se para viver melhor.",
+     tematicas:[
+         { chave:"fisica01",     nome:"tematica04" },
+         { chave:"fisica02",     nome:"tematica05" },
+         { chave:"fisica03",     nome:"tematica06" }
+      ]
+   },
    
   "autocuidado-higiene": {
      nome:"Autocuidado e Higiene", icone:"🧼",
      descricao:"Práticas simples que fazem diferença na saúde.",
      tematicas:[
-         { chave:"autocuidado01",     nome:"temática01" },
-         { chave:"autocuidado02",     nome:"temática02" },
-         { chave:"autocuidado03",     nome:"temática03" }
+         { chave:"autocuidado01",     nome:"tematica07" },
+         { chave:"autocuidado02",     nome:"tematica08" },
+         { chave:"autocuidado03",     nome:"tematica09" }
       ]
    },
 
-  "atividade-fisica":  {
-     nome:"Atividade Física",      icone:"🏃",
-     descricao:"Movimente-se para viver melhor.",
-     tematicas:[
-         { chave:"fisica01",     nome:"temática04" },
-         { chave:"fisica02",     nome:"temática05" },
-         { chave:"fisica03",     nome:"temática06" }
-      ]
-   },
-         
-  "alimentacao-saudavel": {
-     nome:"Alimentação Saudável",  icone:"🥗",
-     descricao:"Hábitos alimentares para melhor qualidade de vida.",
-     tematicas:[
-         { chave:"alimentacao01",     nome:"temática07" },
-         { chave:"alimentacao02",     nome:"temática08" },
-         { chave:"alimentacao03",     nome:"temática09" }
-      ]
-   }
+  "educacao-em-saude": {
+    nome:"Educação em Saúde", icone:"📚",
+    descricao:"Conteúdos educativos para toda a comunidade.",
+    tematicas:[
+      { chave:"educacao01",     nome:"tematica10" },
+      { chave:"educacao02",     nome:"tematica11" },
+      { chave:"educacao03",     nome:"tematica12" },
+    ]
+  },
+
+  "saude-digital": {
+    nome:"Saúde Digital", icone:"💻",
+    descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
+    tematicas:[
+      { chave:"sdigital01,    nome:"tematica13" },
+      { chave:"sdigital02",         nome:"tematica14" },
+      { chave:"sdigidal03", nome:"tematica15" }
+    ]
+  }
+
 };
