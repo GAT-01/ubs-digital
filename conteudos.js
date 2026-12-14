@@ -347,7 +347,7 @@ const CONTEUDOS = [
      id: "janeiro-sdigital01",
      area: "saude-digital",
      mes: 1,
-     categoria: "educacao01",
+     categoria: "sdigital01",
      titulo: "Tematica13",
      texto: [
          "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
