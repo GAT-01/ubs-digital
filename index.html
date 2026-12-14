@@ -58,7 +58,10 @@ ul.fontes a:hover{background:var(--verde-claro)}
 
 .card-link{display:block;text-decoration:none;color:inherit}
 .card-link:hover{outline:3px solid var(--laranja)}
-  
+
+a.chip{display:block;text-decoration:none;color:inherit}
+a.chip:hover{outline:3px solid var(--laranja)}
+
 footer{background:var(--verde-esc);color:#fff;text-align:center;padding:28px 16px;font-size:.9rem}
 footer p{margin:4px 0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -186,7 +189,7 @@ const FONTES = [
 /* Preencham com os dados reais da UBS. */
 const CONTATO = [
   { icone:"📍", titulo:"Endereço", texto:"Trav. Diamantino n° xxx - Bairro Diamantino" },
-  { icone:"🕗", titulo:"Horário de funcionamento", texto:"Segunda a Sexta de 06:00 da manhã até 16:00 da tarde." },
+  { icone:"🕗", titulo:"Horário de funcionamento", texto:"Segunda à Sexta de 06:00 da manhã até 16:00 da tarde." },
   { icone:"📞", titulo:"Telefone", texto:"(93)xxxxx-xxxx" }
 ];
 
@@ -212,8 +215,9 @@ $("lista-fontes").innerHTML = FONTES.map(f =>
   `<li><a href="${f.link}" target="_blank" rel="noopener noreferrer">${f.nome}</a></li>`).join("");
 
 const mesAtual = new Date().getMonth() + 1;
-$("lista-meses").innerHTML = MESES.map(m =>
-  `<div class="chip${m.mes === mesAtual ? " atual" : ""}">${m.nome}</div>`).join("");
+const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().raplace(/\s+/g, "-");
+  $("lista-meses").innerHTML = MESES.map(m =>
+    `<a class="chip${m.mes === mesAtual ? " atual" : ""} href="campanha.html?c=${slug(m.nome)}">${m.nome}</a>`).join("");
 
 const tema = MESES.find(m => m.mes === mesAtual);
 $("mes-atual").innerHTML = tema
