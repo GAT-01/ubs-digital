@@ -15,10 +15,10 @@
 
 const AREAS_INFO = {
 
-      "alimentacao-saudavel": {
-     nome:"Alimentação Saudável",  icone:"🥗",
-     descricao:"Hábitos alimentares para melhor qualidade de vida.",
-     tematicas:[
+   "alimentacao-saudavel": {
+      nome:"Alimentação Saudável",  icone:"🥗",
+      descricao:"Hábitos alimentares para melhor qualidade de vida.",
+      tematicas:[
          { chave:"alimentacao01",     nome:"tematica01" },
          { chave:"alimentacao02",     nome:"tematica02" },
          { chave:"alimentacao03",     nome:"tematica03" }
@@ -46,22 +46,22 @@ const AREAS_INFO = {
    },
 
   "educacao-em-saude": {
-    nome:"Educação em Saúde", icone:"📚",
-    descricao:"Conteúdos educativos para toda a comunidade.",
-    tematicas:[
-      { chave:"educacao01",     nome:"tematica10" },
-      { chave:"educacao02",     nome:"tematica11" },
-      { chave:"educacao03",     nome:"tematica12" },
+     nome:"Educação em Saúde", icone:"📚",
+     descricao:"Conteúdos educativos para toda a comunidade.",
+     tematicas:[
+         { chave:"educacao01",     nome:"tematica10" },
+         { chave:"educacao02",     nome:"tematica11" },
+         { chave:"educacao03",     nome:"tematica12" },
     ]
   },
 
   "saude-digital": {
-    nome:"Saúde Digital", icone:"💻",
-    descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
-    tematicas:[
-      { chave:"sdigital01,    nome:"tematica13" },
-      { chave:"sdigital02",         nome:"tematica14" },
-      { chave:"sdigidal03", nome:"tematica15" }
+     nome:"Saúde Digital", icone:"💻",
+     descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
+     tematicas:[
+         { chave:"sdigital01",     nome:"tematica13" },
+         { chave:"sdigital02",     nome:"tematica14" },
+         { chave:"sdigidal03",     nome:"tematica15" }
     ]
   }
 
