@@ -90,6 +90,7 @@ window.addEventListener("error", function(e){
     <nav aria-label="Menu principal">
       <a href="#inicio">Início</a>
       <a href="#servicos">Serviços</a>
+      <a href="#educacao">Educação em Saúde</a>
       <a href="#campanhas">Campanhas</a>
       <a href="#informacoes">Informações</a>
       <a href="#contato">Contato</a>
@@ -113,6 +114,13 @@ window.addEventListener("error", function(e){
     </div>
   </section>
 
+  <section id="educacao">
+    <div class="container">
+      <h2>Educação em Saúde</h2>
+      <div class="grade" id="lista-areas"></div>
+    </div>
+  </section>
+
   <section id="campanhas">
     <div class="container">
       <h2>Campanhas</h2>
@@ -125,9 +133,7 @@ window.addEventListener("error", function(e){
 
   <section id="informacoes">
     <div class="container">
-      <h2>Informações em Saúde</h2>
-      <div class="grade" id="lista-areas"></div>
-      <h3 class="sub">Fontes Confiáveis de Informação</h3>
+      <h2>Fontes Confiáveis de Informação</h2>
       <ul class="fontes" id="lista-fontes"></ul>
     </div>
   </section>
@@ -192,7 +198,6 @@ const AREAS = [
   { icone:"🥗", titulo:"Alimentação Saudável", texto:"Hábitos alimentares para melhor qualidade de vida.", link:"area.html?area=alimentacao-saudavel" },
   { icone:"🏃", titulo:"Atividade Física", texto:"Movimente-se para viver melhor.", link:"area.html?area=atividade-fisica" },
   { icone:"🧼", titulo:"Autocuidado e Higiene", texto:"Práticas simples que fazem diferença na saúde.", link:"area.html?area=autocuidado-higiene" },
-  { icone:"📚", titulo:"Educação em Saúde", texto:"Conteúdos educativos para toda a comunidade.", link:"area.html?area=educacao-em-saude" },
   { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet.", link:"area.html?area=saude-digital" }
 ];
 
