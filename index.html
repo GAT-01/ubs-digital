@@ -242,7 +242,7 @@ const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase
 const codAtual = Object.keys(CAMPANHAS_INFO).find(k => CAMPANHAS_INFO[k].mes === mesAtual;
 const camp = codAtual ? CAMPANHAS_INFO[codAtual] : null;
   $("mes-atual").innerHTML = camp
-    ? `<a class="mes-link" href="camapanha.html?c=${codAtual}">
+    ? `<a class="mes-link" href="campanha.html?c=${codAtual}">
           <div class="mes-icone" aria-hidden="true">${camp.icone}</div>
           <strong>${camp.nome}</strong>
           <div class="mes-campanha">${camp.campanha || camp.descricao || ""}</div>
