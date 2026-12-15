@@ -27,14 +27,19 @@ nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:6px 2px}
 nav a:hover{text-decoration:underline}
 
-/* Hero */
+/* Abertura e quadro do mês */
 .hero{background:linear-gradient(rgba(30,58,138,.92),rgba(23,37,84,.95));color:#fff;text-align:center;padding:48px 0 40px}
 .hero h1{margin:0 0 12px;font-size:clamp(1.8rem,5vw,2.8rem);color:#fed7aa}
 .hero p{max-width:620px;margin:0 auto 24px;font-size:1.05rem}
-.mes{display:inline-block;background:#fff;color:var(--texto);border-radius:12px;padding:16px 28px;min-width:220px}
+.mes{display:inline-block;background:#fff;color:var(--texto);border-radius:12px;padding:16px 28px;min-width:220px;max-width:600px}
 .mes span{display:block;font-size:.85rem;color:#4b5563}
 .mes strong{display:block;font-size:1.6rem;color:var(--laranja)}
 .mes em{font-style:normal;font-size:.9rem}
+.mes-link{display:block;color:inherit;text-decoration:none}
+.mes-link:hover strong{text-decoration:underline}
+.mes-icone{font-size:2.4rem;line-height:1}
+.mes-campanha{font-size:.95rem;font-weight:600;color:#374151;margin:8px 0}
+.mes-frases p{margin:2px 0;font-size:.95rem;font-style:italic}
 
 /* Seções */
 section{padding:40px 0}
@@ -51,42 +56,34 @@ h3{margin:0 0 6px;color:var(--verde)}
 .chip.atual{outline:3px solid var(--laranja)}
 .aviso{border-left:5px solid var(--laranja)}
 .aviso small{color:#4b5563}
-.alerta{background:#fff7ed;border-left:5px solid var(--laranja);border-radius:8px;padding:14px 18px;margin-top:24px}
 ul.fontes{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
 ul.fontes a{display:block;background:#fff;border-radius:10px;padding:12px 16px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.1)}
 ul.fontes a:hover{background:var(--verde-claro)}
 
 .card-link{display:block;text-decoration:none;color:inherit}
 .card-link:hover{outline:3px solid var(--laranja)}
-
 a.chip{display:block;text-decoration:none;color:inherit}
 a.chip:hover{outline:3px solid var(--laranja)}
 
-.mes{max-width:600px}
-.mes-link{display:block;color:inherit;text-decoration:none}
-.mes-link:hover strong{text-decoration:underline}
-.mes-icone{font-size:2.4rem;line-height:1}
-.mes-campanha{font-size:.95rem;font-weight:600;color:#374151;margin:8px 0}
-.mes-frases p{margin:2px 0;font-size:.95rem;font-style:italic}
-  
 footer{background:var(--verde-esc);color:#fff;text-align:center;padding:28px 16px;font-size:.9rem}
 footer p{margin:4px 0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-  
-  <script>
-    window.addEventListener("error",function(e){
-      var d = document.creatElement("div");
-      d.style.cssText = "background:#fff3cd;color:#000;padding:12px;margin:12px;border:2px solid #c2410c; font:14px monospace;word-break:break-word";
-      d.textContent = "ERROR: " + e.message + " | arquivo: " + String(e.filename || "").split("/").pop() + " | linha: " + e.lineno;
-      document.body.insertBefore(d, document.body.firstChild);
-    });
-  </script>
+
+<script>
+/* Diagnóstico: se algo falhar em qualquer script, o erro aparece na tela. */
+window.addEventListener("error", function(e){
+  var d = document.createElement("div");
+  d.style.cssText = "background:#fff3cd;color:#000;padding:12px;margin:12px;border:2px solid #c2410c;font:14px monospace;word-break:break-word";
+  d.textContent = "ERRO: " + e.message + " | arquivo: " + String(e.filename || "").split("/").pop() + " | linha: " + e.lineno;
+  document.body.insertBefore(d, document.body.firstChild);
+});
+</script>
 
 <script src="campanhas.js"></script>
-  
+
 <header>
   <div class="container">
     <div class="marca">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></div>
@@ -174,27 +171,28 @@ const AVISOS = [
   { titulo:"Exemplo de aviso", data:"01/01/2026", texto:"Substitua este texto por campanhas, horários, eventos ou comunicados importantes." }
 ];
 
-/* Meses temáticos: mes = número do mês (1 a 12). O site destaca o mês atual sozinho. */
+/* Meses temáticos: mes = número do mês (1 a 12). O site destaca o mês atual sozinho.
+   O nome gera o código da página do mês (ex.: "Janeiro Branco" vira "janeiro-branco"). */
 const MESES = [
-  { mes:1,  nome:"Janeiro Branco",      tema:"Quem cuida da mente, cuida da vida." },
-  { mes:2,  nome:"Fevereiro Laranja",   tema:"" },
-  { mes:3,  nome:"Março Lilás",         tema:"" },
-  { mes:4,  nome:"Abril Verde",         tema:"" },
-  { mes:5,  nome:"Maio Amarelo",        tema:"" },
-  { mes:6,  nome:"Junho Vermelho",      tema:"" },
-  { mes:7,  nome:"Julho Amarelo",       tema:"" },
-  { mes:8,  nome:"Agosto Dourado",      tema:"" },
-  { mes:9,  nome:"Setembro Amarelo",    tema:"" },
-  { mes:10, nome:"Outubro Rosa",        tema:"" },
-  { mes:11, nome:"Novembro Azul",       tema:"" },
-  { mes:12, nome:"Dezembro Vermelho",   tema:"" }
+  { mes:1,  nome:"Janeiro Branco",    tema:"" },
+  { mes:2,  nome:"Fevereiro Laranja", tema:"" },
+  { mes:3,  nome:"Março Lilás",       tema:"" },
+  { mes:4,  nome:"Abril Verde",       tema:"" },
+  { mes:5,  nome:"Maio Amarelo",      tema:"" },
+  { mes:6,  nome:"Junho Vermelho",    tema:"" },
+  { mes:7,  nome:"Julho Amarelo",     tema:"" },
+  { mes:8,  nome:"Agosto Dourado",    tema:"" },
+  { mes:9,  nome:"Setembro Amarelo",  tema:"" },
+  { mes:10, nome:"Outubro Rosa",      tema:"" },
+  { mes:11, nome:"Novembro Azul",     tema:"" },
+  { mes:12, nome:"Dezembro Vermelho", tema:"" }
 ];
 
 const AREAS = [
   { icone:"🥗", titulo:"Alimentação Saudável", texto:"Hábitos alimentares para melhor qualidade de vida.", link:"area.html?area=alimentacao-saudavel" },
   { icone:"🏃", titulo:"Atividade Física", texto:"Movimente-se para viver melhor.", link:"area.html?area=atividade-fisica" },
   { icone:"🧼", titulo:"Autocuidado e Higiene", texto:"Práticas simples que fazem diferença na saúde.", link:"area.html?area=autocuidado-higiene" },
-  { icone:"📚", titulo:"Educação em Saúde", texto:"Conteúdos educativos para toda a comunidade.",link:"area.html?area=educacao-em-saude" },
+  { icone:"📚", titulo:"Educação em Saúde", texto:"Conteúdos educativos para toda a comunidade.", link:"area.html?area=educacao-em-saude" },
   { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet.", link:"area.html?area=saude-digital" }
 ];
 
@@ -220,7 +218,7 @@ const cartao = i => {
   const miolo = `<div class="icone" aria-hidden="true">${i.icone}</div><h3>${i.titulo}</h3><p>${i.texto}</p>`;
   return i.link
     ? `<a class="card card-link" href="${i.link}">${miolo}</a>`
-    : `<div class="card">${miolo}</div>`
+    : `<div class="card">${miolo}</div>`;
 };
 
 $("lista-servicos").innerHTML = SERVICOS.map(cartao).join("");
@@ -236,19 +234,19 @@ $("lista-fontes").innerHTML = FONTES.map(f =>
 
 const mesAtual = new Date().getMonth() + 1;
 const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "-");
-  $("lista-meses").innerHTML = MESES.map(m =>
-    `<a class="chip${m.mes === mesAtual ? " atual" : ""}" href="campanha.html?c=${slug(m.nome)}">${m.nome}</a>`).join("");
+$("lista-meses").innerHTML = MESES.map(m =>
+  `<a class="chip${m.mes === mesAtual ? " atual" : ""}" href="campanha.html?c=${slug(m.nome)}">${m.nome}</a>`).join("");
 
-const codAtual = Object.keys(CAMPANHAS_INFO).find(k => CAMPANHAS_INFO[k].mes === mesAtual;
+const codAtual = Object.keys(CAMPANHAS_INFO).find(k => CAMPANHAS_INFO[k].mes === mesAtual);
 const camp = codAtual ? CAMPANHAS_INFO[codAtual] : null;
-  $("mes-atual").innerHTML = camp
-    ? `<a class="mes-link" href="campanha.html?c=${codAtual}">
-          <div class="mes-icone" aria-hidden="true">${camp.icone}</div>
-          <strong>${camp.nome}</strong>
-          <div class="mes-campanha">${camp.campanha || camp.descricao || ""}</div>
-          <div class="mes-frases">${(camp.frases || []).map(f => `<p>${f}</p>`).join("")}</div>
-        </a>`
-     : `<span>Mês Temático</span><strong>Cuide da sua Saúde</strong><em>Confira os Serviços da UBS</em>`;
+$("mes-atual").innerHTML = camp
+  ? `<a class="mes-link" href="campanha.html?c=${codAtual}">
+       <div class="mes-icone" aria-hidden="true">${camp.icone}</div>
+       <strong>${camp.nome}</strong>
+       <div class="mes-campanha">${camp.campanha || camp.descricao || ""}</div>
+       <div class="mes-frases">${(camp.frases || []).map(f => `<p>${f}</p>`).join("")}</div>
+     </a>`
+  : `<span>Mês Temático</span><strong>Cuide da sua saúde</strong><em>Confira os serviços da UBS</em>`;
 
 $("ano").textContent = new Date().getFullYear();
 </script>
