@@ -66,7 +66,7 @@ window.addEventListener("error", function(e){
 <header>
   <div class="container">
     <a class="marca" href="index.html">🏥 UBS DIGITAL<small>+ Saúde para a Comunidade!</small></a>
-    <a class="voltar" href="index.html#informacoes">← Voltar ao início</a>
+    <a class="voltar" href="index.html#educacao">← Voltar ao início</a>
   </div>
 </header>
 
@@ -127,7 +127,7 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 if (!info) {
   document.title = "Área não encontrada | UBS Digital";
   document.getElementById("titulo").textContent = "Área não encontrada";
-  document.getElementById("bloco").innerHTML = `<p>Essa área não existe. <a href="index.html#informacoes">Voltar ao início</a>.</p>`;
+  document.getElementById("bloco").innerHTML = `<p>Essa área não existe. <a href="index.html#educacao">Voltar ao início</a>.</p>`;
 } else {
   document.title = info.nome + " | UBS Digital";
   document.getElementById("titulo").textContent = info.icone + " " + info.nome;
@@ -190,5 +190,3 @@ function desenhar(){
 </script>
 </body>
 </html>
-
-
