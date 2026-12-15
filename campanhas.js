@@ -1,5 +1,3 @@
-campanhas.js
-
 /* =====================================================================
    MESES TEMÁTICOS (CAMPANHAS)
    Cada mês temático abre uma página (campanha.html) com 5 botões:
