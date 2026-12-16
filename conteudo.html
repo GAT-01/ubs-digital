@@ -101,32 +101,42 @@ if (!c) {
 } else {
   document.title = c.titulo + " | UBS Digital";
   const codArea = areaDe(c);
-  const ehCamp = !!CAMPANHAS_INFO[codArea];
-  const areaInfo = ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea];
+  const ehSobre = codArea === "sobre";
+  const ehCamp = !ehSobre && !!CAMPANHAS_INFO[codArea];
+  const areaInfo = ehSobre ? { nome:"Sobre o Projeto" } : (ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea]);
   const temas = ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []);
   const tema = temas.find(t => t.chave === c.categoria);
   const nomeTema = ehCartilha(c) ? "Cartilha Educativa" : (tema ? tema.nome : "Temática");
-  const rotulo = ehCamp
-    ? (areaInfo.nome + " · " + nomeTema)
-    : ((c.mes ? NOMES_MESES[c.mes - 1] + " · " : "") + (areaInfo ? areaInfo.nome : "") + " · " + nomeTema);
+  const rotulo = ehSobre
+    ? "Sobre o Projeto"
+    : (ehCamp
+        ? (areaInfo.nome + " · " + nomeTema)
+        : ((c.mes ? NOMES_MESES[c.mes - 1] + " · " : "") + (areaInfo ? areaInfo.nome : "") + " · " + nomeTema));
   const voltar = document.getElementById("voltar");
-  voltar.href = ehCamp
-    ? `campanha.html?c=${encodeURIComponent(codArea)}`
-    : `area.html?area=${encodeURIComponent(codArea)}&mes=${c.mes}`;
+  voltar.href = ehSobre
+    ? "index.html#sobre"
+    : (ehCamp
+        ? `campanha.html?c=${encodeURIComponent(codArea)}`
+        : `area.html?area=${encodeURIComponent(codArea)}&mes=${c.mes}`);
   voltar.textContent = "← Voltar para " + (areaInfo ? areaInfo.nome : "a lista");
   const figura = c.imagem
     ? `<figure><img src="${esc(c.imagem)}" alt="${esc(c.imagemAlt || "")}">${c.imagemFonte ? `<figcaption>Imagem: ${esc(c.imagemFonte)}</figcaption>` : ""}</figure>`
     : "";
-  const paragrafos = (c.texto || []).map(p => `<p>${esc(p)}</p>`).join("");
-  const fonte = c.linkFonte
-    ? ` (<a href="${esc(c.linkFonte)}" target="_blank" rel="noopener noreferrer">fonte original</a>)`
+  /* Na página Sobre, "Rótulo: texto" mostra o rótulo em negrito. */
+  const paragrafos = (c.texto || []).map(p => {
+    const m = ehSobre && /^([^:]{2,60}):\s+(.*)$/.exec(p);
+    return m ? `<p><strong>${esc(m[1])}:</strong> ${esc(m[2])}</p>` : `<p>${esc(p)}</p>`;
+  }).join("");
+  const link = c.linkFonte ? (/^https?:\/\//.test(c.linkFonte) ? c.linkFonte : "https://" + c.linkFonte) : "";
+  const fonte = link
+    ? ` (<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">fonte original</a>)`
     : "";
   alvo.innerHTML = `
     <p class="rotulo">${esc(rotulo)}</p>
     <h1>${esc(c.titulo)}</h1>
     ${figura}
     ${paragrafos}
-    <div class="creditos"><p>Texto: ${esc(c.autor || "")}${fonte}</p></div>`;
+    ${c.autor ? `<div class="creditos"><p>Texto: ${esc(c.autor)}${fonte}</p></div>` : ""}`;
 }
 </script>
 </body>
