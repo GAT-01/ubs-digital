@@ -25,7 +25,7 @@ header .container{display:flex;flex-wrap:wrap;align-items:center;justify-content
 .marca small{display:block;font-size:.75rem;font-weight:400}
 nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:6px 2px}
-nav a:hover{text-decoration:underline}
+nav a:hover,nav a.ativo{text-decoration:underline}
 
 /* Abertura e quadro do mês */
 .hero{background:linear-gradient(rgba(30,58,138,.92),rgba(23,37,84,.95));color:#fff;text-align:center;padding:48px 0 40px}
@@ -43,7 +43,8 @@ nav a:hover{text-decoration:underline}
 
 /* Seções */
 section{padding:40px 0}
-section:nth-of-type(even){background:var(--verde-claro)}
+section.alt{background:var(--verde-claro)}
+section[hidden]{display:none}
 h2{color:var(--laranja);font-size:1.6rem;margin:0 0 20px;text-align:center}
 h3{margin:0 0 6px;color:var(--verde)}
 .grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
@@ -93,7 +94,7 @@ window.addEventListener("error", function(e){
       <a href="#educacao">Educação em Saúde</a>
       <a href="#campanhas">Campanhas</a>
       <a href="#informacoes">Informações</a>
-      <a href="#contato">Contato</a>
+      <a href="#sobre">Sobre o Projeto</a>
     </nav>
   </div>
 </header>
@@ -124,8 +125,6 @@ window.addEventListener("error", function(e){
   <section id="campanhas">
     <div class="container">
       <h2>Campanhas</h2>
-      <h3 class="sub">Avisos da UBS</h3>
-      <div class="grade" id="lista-avisos"></div>
       <h3 class="sub">Meses Temáticos</h3>
       <div class="chips" id="lista-meses"></div>
     </div>
@@ -135,6 +134,20 @@ window.addEventListener("error", function(e){
     <div class="container">
       <h2>Fontes Confiáveis de Informação</h2>
       <ul class="fontes" id="lista-fontes"></ul>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container">
+      <h2>Sobre o Projeto</h2>
+      <div class="grade" id="lista-sobre"></div>
+    </div>
+  </section>
+
+  <section id="avisos">
+    <div class="container">
+      <h2>Avisos da UBS</h2>
+      <div class="grade" id="lista-avisos"></div>
     </div>
   </section>
 
@@ -201,6 +214,13 @@ const AREAS = [
   { icone:"💻", titulo:"Saúde Digital", texto:"Como encontrar informações confiáveis na internet.", link:"area.html?area=saude-digital" }
 ];
 
+/* Sobre o Projeto: cada opção abre uma página (o texto fica no conteudos.js, com area:"sobre"). */
+const SOBRE = [
+  { icone:"🎓", titulo:"Projeto PET-Saúde Digital", texto:"O que é, onde atua, público-alvo e objetivo.", link:"conteudo.html?id=sobre-pet-saude-digital" },
+  { icone:"🏥", titulo:"Projeto UBS Digital", texto:"O que é, onde atua, público-alvo e objetivo.", link:"conteudo.html?id=sobre-ubs-digital" },
+  { icone:"👥", titulo:"Integrantes do GAT-01", texto:"Coordenação, preceptores, orientadores, monitores, cenário de atuação e instituições participantes.", link:"conteudo.html?id=sobre-integrantes-gat01" }
+];
+
 const FONTES = [
   { nome:"Ministério da Saúde", link:"https://www.gov.br/saude" },
   { nome:"FIOCRUZ", link:"https://portal.fiocruz.br" },
@@ -228,6 +248,7 @@ const cartao = i => {
 
 $("lista-servicos").innerHTML = SERVICOS.map(cartao).join("");
 $("lista-areas").innerHTML = AREAS.map(cartao).join("");
+$("lista-sobre").innerHTML = SOBRE.map(cartao).join("");
 $("lista-contato").innerHTML = CONTATO.map(cartao).join("");
 
 $("lista-avisos").innerHTML = AVISOS.length
@@ -252,6 +273,35 @@ $("mes-atual").innerHTML = camp
        <div class="mes-frases">${(camp.frases || []).map(f => `<p>${f}</p>`).join("")}</div>
      </a>`
   : `<span>Mês Temático</span><strong>Cuide da sua saúde</strong><em>Confira os serviços da UBS</em>`;
+
+/* Tela inicial enxuta: só aparecem os Avisos e o Contato.
+   As demais seções aparecem quando o botão do menu é clicado. */
+const VISOES = {
+  inicio:["avisos","contato"], avisos:["avisos","contato"], contato:["avisos","contato"],
+  servicos:["servicos"], educacao:["educacao"], campanhas:["campanhas"],
+  informacoes:["informacoes"], sobre:["sobre"]
+};
+const nomeDoHash = () => decodeURIComponent(location.hash.replace("#", ""));
+
+function mostrar(nome, rolar){
+  if (!VISOES[nome]) nome = "inicio";
+  const ids = VISOES[nome];
+  let n = 0;
+  document.querySelectorAll("main > section").forEach(sec => {
+    const ver = ids.includes(sec.id);
+    sec.hidden = !ver;
+    sec.classList.toggle("alt", ver && (n++ % 2 === 1));
+  });
+  const ativo = (nome === "avisos" || nome === "contato") ? "inicio" : nome;
+  document.querySelectorAll("nav a").forEach(a =>
+    a.classList.toggle("ativo", a.getAttribute("href") === "#" + ativo));
+  if (rolar) {
+    if (ativo === "inicio") window.scrollTo({ top: 0, behavior: "smooth" });
+    else document.getElementById(ids[0]).scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+window.addEventListener("hashchange", () => mostrar(nomeDoHash(), true));
+mostrar(nomeDoHash(), location.hash !== "");
 
 $("ano").textContent = new Date().getFullYear();
 </script>
