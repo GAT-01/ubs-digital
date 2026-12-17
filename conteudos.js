@@ -500,7 +500,57 @@ const CONTEUDOS = [
    tipo: "pdf",
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
-}
+},
+
+{
+   imagem: "",
+   imagemAlt: "",
+   id: "Sobre-pet-saude-digital",
+   area: "sobre",
+   categoria: "sobre",
+   titulo: "Projeto PET-Saúde Digital",
+   testo: [
+      "O que é o o pojeto: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Onde atua: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Público-Alvo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Objetivo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+   ],
+},
+
+{
+   imagem: "",
+   imagemAlt: "",
+   id: "Sobre-pet-saude-digital",
+   area: "sobre",
+   categoria: "sobre",
+   titulo: "Projeto UBS DIGITAL",
+   testo: [
+      "O que é o o pojeto: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Onde atua: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Público-Alvo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Objetivo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+   ],
+},
+
+{
+
+   id: "Sobre-pet-saude-digital",
+   area: "sobre",
+   categoria: "sobre",
+   titulo: "Integrantes do GAT-01",
+   testo: [
+      "Coordenadora Geral: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Coordenadora GAT-01: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Tutor: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Preceptores: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Orientadora: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Monitores: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+      "Instituições Parceiras: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
+   ],
+      
+   imagem: "",
+   imagemAlt: "",
+},
 
 ];
 
