@@ -528,7 +528,7 @@ const CONTEUDOS = [
    area: "sobre",
    categoria: "sobre",
    titulo: "Projeto PET-Saúde Digital",
-   testo: [
+   texto: [
       "O que é o o pojeto: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Onde atua: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Público-Alvo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
@@ -543,7 +543,7 @@ const CONTEUDOS = [
    area: "sobre",
    categoria: "sobre",
    titulo: "Projeto UBS DIGITAL",
-   testo: [
+   texto: [
       "O que é o o pojeto: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Onde atua: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Público-Alvo: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
@@ -556,7 +556,7 @@ const CONTEUDOS = [
    area: "sobre",
    categoria: "sobre",
    titulo: "Integrantes do GAT-01",
-   testo: [
+   texto: [
       "Coordenadora Geral: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Coordenadora GAT-01: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
       "Tutor: Texto provisório. O conteúdo ofocial deverá ser preenchido neste espaço!",
