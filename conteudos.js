@@ -552,7 +552,6 @@ const CONTEUDOS = [
 },
 
 {
-
    id: "Sobre-pet-saude-digital",
    area: "sobre",
    categoria: "sobre",
@@ -569,7 +568,7 @@ const CONTEUDOS = [
       
    imagem: "",
    imagemAlt: ""
-},
+}
 
 ];
 
