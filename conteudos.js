@@ -44,7 +44,9 @@
   // }
 
 const CONTEUDOS = [
-   //* MESES TEMÁTICOS - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   //* MESES TEMÁTICOS *//
+ //* JANEIRO BRANCO: TEMÁTICA 01 *//
+//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
    {
       id: "janeiro-branco-01",
       area: "janeiro-branco",
@@ -64,6 +66,10 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
+   //* MESES TEMÁTICOS *//
+ //* JANEIRO BRANCO: TEMÁTICA 02 *//
+//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   
     {
       id: "janeiro-branco-02",
       area: "janeiro-branco",
@@ -83,6 +89,10 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
+   //* MESES TEMÁTICOS *//
+ //* JANEIRO BRANCO: TEMÁTICA 03 *//
+//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   
    {
       id: "janeiro-branco-03",
       area: "janeiro-branco",
@@ -102,6 +112,10 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
+   //* MESES TEMÁTICOS *//
+ //* JANEIRO BRANCO: TEMÁTICA 04 *//
+//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   
    {
       id: "janeiro-branco-04",
       area: "janeiro-branco",
@@ -121,6 +135,10 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
+  //* MESES TEMÁTICOS *//
+ //* JANEIRO BRANCO: MATERIAL INFORMATIVO EM FORMATO PDF *//
+//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   
    {
       id: "janeiro-branco-cartilha",
       area: "janeiro-branco",
