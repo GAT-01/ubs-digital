@@ -44,7 +44,7 @@
   // }
 
 const CONTEUDOS = [
-   /* MESES TEMÁTICOS - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
+   //* MESES TEMÁTICOS - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
    {
       id: "janeiro-branco-01",
       area: "janeiro-branco",
@@ -131,7 +131,9 @@ const CONTEUDOS = [
       autor: "PET-Saúde Digital - GAT-01"
    },
 
-  /* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. */
+  //* EDUCAÇÃO EM SAÚDE *//
+ //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* BLOCO ALIMENTAÇÃO SAUDÁVEL - MÊS: JANEIRO *//
   {
      id: "janeiro-alimentacao01",
      area: "alimentacao-saudavel",
@@ -207,7 +209,11 @@ const CONTEUDOS = [
    arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
-
+   
+  //* EDUCAÇÃO EM SAÚDE *//
+ //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* BLOCO ATIVIDADE FÍSICA - MÊS: JANEIRO*//
+   
 {
      id: "janeiro-fisica01",
      area: "atividade-fisica",
@@ -281,6 +287,9 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
+  //* EDUCAÇÃO EM SAÚDE *//
+ //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* BLOCO AUTOCUIDADO E HIGIENE - MÊS: JANEIRO *//
 
 {
      id: "janeiro-autocuidado01",
@@ -355,6 +364,10 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
+  //* EDUCAÇÃO EM SAÚDE *//
+ //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* BLOCO EDUCAÇÃO EM SAÚDE - MÊS: JANEIRO *//
+   
 {
      id: "janeiro-educacao01",
      area: "educacao-em-saude",
@@ -428,6 +441,9 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
+  //* EDUCAÇÃO EM SAÚDE *//
+ //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* BLOCO SAÚDE DIGITAL - MÊS: JANEIRO *//
 
 {
      id: "janeiro-sdigital01",
@@ -502,6 +518,9 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
+  //* SOBRE O PROJETO *//
+ //* CONTEÚDO DE APRESENTAÇÃO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+
 {
    imagem: "",
    imagemAlt: "",
@@ -550,7 +569,7 @@ const CONTEUDOS = [
       
    imagem: "",
    imagemAlt: "",
-},
+}
 
 ];
 
