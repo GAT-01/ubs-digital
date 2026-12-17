@@ -568,8 +568,8 @@ const CONTEUDOS = [
    ],
       
    imagem: "",
-   imagemAlt: "",
-}
+   imagemAlt: ""
+},
 
 ];
 
