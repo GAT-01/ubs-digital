@@ -524,7 +524,7 @@ const CONTEUDOS = [
 {
    imagem: "",
    imagemAlt: "",
-   id: "Sobre-pet-saude-digital",
+   id: "sobre-pet-saude-digital",
    area: "sobre",
    categoria: "sobre",
    titulo: "Projeto PET-Saúde Digital",
@@ -539,7 +539,7 @@ const CONTEUDOS = [
 {
    imagem: "",
    imagemAlt: "",
-   id: "Sobre-pet-saude-digital",
+   id: "sobre-ubs-digital",
    area: "sobre",
    categoria: "sobre",
    titulo: "Projeto UBS DIGITAL",
@@ -552,7 +552,7 @@ const CONTEUDOS = [
 },
 
 {
-   id: "Sobre-pet-saude-digital",
+   id: "sobre-integrantes-gat01",
    area: "sobre",
    categoria: "sobre",
    titulo: "Integrantes do GAT-01",
