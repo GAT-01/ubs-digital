@@ -97,8 +97,8 @@ const CAMPANHAS_INFO = {
   },
   "dezembro-vermelho": {
     nome:"Dezembro Vermelho", icone:"❤️", mes:12,
-    descricao:"Prevenção do HIV/aids e de outras ISTs.",
-    campanha:"Mês de conscientização sobre a Prevenção do HIV/aids e de outras ISTs",
+    descricao:"Prevenção do HIV/AIDS e de outras ISTs.",
+    campanha:"Mês de conscientização sobre a Prevenção do HIV/AIDS e de outras ISTs",
     frases:["Informação, prevenção e teste protegem a vida!", "Respeito e cuidado combatem o preconceito."]
   }
 };
