@@ -19,7 +19,7 @@
    ===================================================================== */
 
 const TEMAS_SERVICO = [
-  { chave:"Acompanhamento do Crescimento e Desenvolvimento ", nome:"Temática-01" },
+  { chave:" ", nome:"Temática-01" },
   { chave:"tema02", nome:"Temática-02" },
   { chave:"tema03", nome:"Temática-03" },
   { chave:"tema04", nome:"Temática-04" }
