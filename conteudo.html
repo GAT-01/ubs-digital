@@ -69,6 +69,7 @@ window.addEventListener("error", function(e){
 
 <script src="areas.js"></script>
 <script src="campanhas.js"></script>
+<script src="servicos.js"></script>
 <script src="conteudos.js"></script>
 <script>
 /* Verificação: avisa na tela se algum arquivo de apoio não carregou. */
@@ -76,6 +77,7 @@ window.addEventListener("error", function(e){
   const faltando = [];
   if (typeof AREAS_INFO === "undefined") faltando.push("areas.js");
   if (typeof CAMPANHAS_INFO === "undefined") faltando.push("campanhas.js");
+  if (typeof SERVICOS_INFO === "undefined") faltando.push("servicos.js");
   if (typeof CONTEUDOS === "undefined") faltando.push("conteudos.js");
   if (faltando.length) {
     document.querySelector("main").innerHTML =
@@ -102,22 +104,28 @@ if (!c) {
   document.title = c.titulo + " | UBS Digital";
   const codArea = areaDe(c);
   const ehSobre = codArea === "sobre";
-  const ehCamp = !ehSobre && !!CAMPANHAS_INFO[codArea];
-  const areaInfo = ehSobre ? { nome:"Sobre o Projeto" } : (ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea]);
-  const temas = ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []);
+  const ehServ = !ehSobre && !!SERVICOS_INFO[codArea];
+  const ehCamp = !ehSobre && !ehServ && !!CAMPANHAS_INFO[codArea];
+  const areaInfo = ehSobre ? { nome:"Sobre o Projeto" }
+    : (ehServ ? SERVICOS_INFO[codArea] : (ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea]));
+  const temas = ehServ ? temasDoServico(codArea)
+    : (ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []));
   const tema = temas.find(t => t.chave === c.categoria);
-  const nomeTema = ehCartilha(c) ? "Cartilha Educativa" : (tema ? tema.nome : "Temática");
+  const nomeCartilha = ehServ ? NOME_PDF_SERVICO : "Cartilha Educativa";
+  const nomeTema = ehCartilha(c) ? nomeCartilha : (tema ? tema.nome : "Temática");
   const rotulo = ehSobre
     ? "Sobre o Projeto"
-    : (ehCamp
+    : ((ehServ || ehCamp)
         ? (areaInfo.nome + " · " + nomeTema)
         : ((c.mes ? NOMES_MESES[c.mes - 1] + " · " : "") + (areaInfo ? areaInfo.nome : "") + " · " + nomeTema));
   const voltar = document.getElementById("voltar");
   voltar.href = ehSobre
     ? "index.html#sobre"
-    : (ehCamp
-        ? `campanha.html?c=${encodeURIComponent(codArea)}`
-        : `area.html?area=${encodeURIComponent(codArea)}&mes=${c.mes}`);
+    : (ehServ
+        ? `servico.html?s=${encodeURIComponent(codArea)}`
+        : (ehCamp
+            ? `campanha.html?c=${encodeURIComponent(codArea)}`
+            : `area.html?area=${encodeURIComponent(codArea)}&mes=${c.mes}`));
   voltar.textContent = "← Voltar para " + (areaInfo ? areaInfo.nome : "a lista");
   const figura = c.imagem
     ? `<figure><img src="${esc(c.imagem)}" alt="${esc(c.imagemAlt || "")}">${c.imagemFonte ? `<figcaption>Imagem: ${esc(c.imagemFonte)}</figcaption>` : ""}</figure>`
