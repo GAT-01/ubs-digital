@@ -19,13 +19,13 @@
    ===================================================================== */
 
 const TEMAS_SERVICO = [
-  { chave:"tema01", nome:"Temática-01" },
-  { chave:"tema02", nome:"Temática-02" },
-  { chave:"tema03", nome:"Temática-03" },
-  { chave:"tema04", nome:"Temática-04" }
+  { chave:"tema01", nome:"Conteúdo-01" },
+  { chave:"tema02", nome:"Conteúdo-02" },
+  { chave:"tema03", nome:"Conteúdo-03" },
+  { chave:"tema04", nome:"Conteúdo-04" }
 ];
 
-const NOME_PDF_SERVICO = "Conteúdo-05";
+const NOME_PDF_SERVICO = "Material em PDF";
 
 const SERVICOS_INFO = {
   "vacinacao": { nome:"Vacinação", icone:"💉", descricao:"Calendário vacinal, campanhas e orientações." },
