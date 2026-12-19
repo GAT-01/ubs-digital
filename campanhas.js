@@ -31,56 +31,56 @@ const TEMAS_PADRAO = [
 const CAMPANHAS_INFO = {
   "janeiro-branco": {
     nome:"Janeiro Branco", icone:"🤍", mes:1,
-    descricao:"Quem cuida da mente, cuida da vida.",
+    descricao:"Conscientização sobre Saúde Mental e Emocional",
     campanha:"Mês de conscientização sobre Saúde Mental e Emocional",
     frases:["Quem cuida da mente, cuida da vida!", "Saúde mental não é tarefa para uma pessoa só!"]
   },
   "fevereiro-laranja": {
     nome:"Fevereiro Laranja", icone:"🧡", mes:2,
-    descricao:"Conscientização sobre a leucemia e a doação de medula óssea.",
+    descricao:"Conscientização sobre a Leucemia e a Doação de Medula Óssea.",
     campanha:"Mês de conscientização sobre a Leucemia e a Doação de Medula Óssea",
     frases:["Informação salva vidas!", "Quanto mais cedo o diagnóstico, maiores as chances de cura."]
   },
   "marco-lilas": {
     nome:"Março Lilás", icone:"💜", mes:3,
-    descricao:"Prevenção do câncer do colo do útero.",
+    descricao:"Prevenção do Câncer do Colo do Útero.",
     campanha:"Mês de conscientização sobre a Prevenção do Câncer do Colo do Útero",
     frases:["Prevenir é um ato de cuidado com você!", "Procure a UBS e faça o exame preventivo."]
   },
   "abril-verde": {
     nome:"Abril Verde", icone:"💚", mes:4,
-    descricao:"Segurança e saúde no trabalho.",
+    descricao:"Segurança e saúde no Trabalho.",
     campanha:"Mês de conscientização sobre Segurança e Saúde no Trabalho",
     frases:["Trabalho seguro é trabalho com saúde!", "Prevenir acidentes é responsabilidade de todos."]
   },
   "maio-amarelo": {
     nome:"Maio Amarelo", icone:"💛", mes:5,
-    descricao:"Segurança no trânsito.",
+    descricao:"Segurança no Trânsito.",
     campanha:"Mês de conscientização sobre a Segurança no Trânsito",
     frases:["No trânsito, a vida vem sempre em primeiro lugar!", "Sua atitude pode salvar vidas."]
   },
   "junho-vermelho": {
     nome:"Junho Vermelho", icone:"❤️", mes:6,
-    descricao:"Doação de sangue.",
+    descricao:"Doação de Sangue.",
     campanha:"Mês de conscientização sobre a Doação de Sangue",
     frases:["Doe sangue, doe vida!", "Um gesto simples pode ajudar a salvar várias pessoas."]
   },
   "julho-amarelo": {
     nome:"Julho Amarelo", icone:"💛", mes:7,
-    descricao:"Prevenção e combate às hepatites virais.",
+    descricao:"Prevenção e Combate às Hepatites Virais.",
     campanha:"Mês de conscientização sobre as Hepatites Virais",
     frases:["Teste, trate e previna!", "Procure a UBS e saiba como fazer o teste."]
   },
   "agosto-dourado": {
     nome:"Agosto Dourado", icone:"💛", mes:8,
-    descricao:"Incentivo ao aleitamento materno.",
+    descricao:"Incentivo ao Aleitamento Materno.",
     campanha:"Mês de conscientização sobre o Aleitamento Materno",
     frases:["Amamentar é um ato de amor e de saúde!", "O leite materno protege e nutre o bebê."]
   },
   "setembro-amarelo": {
     nome:"Setembro Amarelo", icone:"💛", mes:9,
-    descricao:"Valorização da vida e prevenção do suicídio.",
-    campanha:"Mês de conscientização sobre a Prevenção do Suicídio",
+    descricao:"Valorização da Vida e Prevenção do Suicídio.",
+    campanha:"Mês de conscientização sobre Valorização da Vida e Prevenção do Suicídio",
     frases:["Falar é a melhor solução!", "Você não está sozinho: ligue 188 (CVV) ou procure a UBS."]
   },
   "outubro-rosa": {
