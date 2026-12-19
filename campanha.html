@@ -142,7 +142,7 @@ if (!info) {
   const chaves = temas.map(t => t.chave);
   tematicas.filter(c => !chaves.includes(c.categoria)).forEach(c => html.push(botao(c, "Conteúdo")));
 
-  if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, "Material em PDF")));
+  if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, "Cartilha Educativa")));
   else html.push(vazio("Cartilha Educativa"));
 
   document.getElementById("bloco").innerHTML =
