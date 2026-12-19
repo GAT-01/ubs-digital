@@ -725,7 +725,6 @@ const CONTEUDOS = [
     imagemFonte: ""
   },
 
-
    //* SERVIÇOS *//
  //* SAÚDE DO IDOSO *//
 //* TEMÁTICA - 02: substitua o texto provisório pelo conteúdo real *//
@@ -746,7 +745,6 @@ const CONTEUDOS = [
     imagemFonte: ""
   },
 
-
    //* SERVIÇOS *//
  //* SAÚDE DO IDOSO *//
 //* TEMÁTICA - 03: substitua o texto provisório pelo conteúdo real *//
@@ -766,7 +764,6 @@ const CONTEUDOS = [
     imagemAlt: "",
     imagemFonte: ""
   },
-
 
    //* SERVIÇOS *//
  //* SAÚDE DO IDOSO *//
@@ -802,9 +799,9 @@ const CONTEUDOS = [
     autor: "PET-SAÚDE DIGITAL - GAT-01"
   },
 
-   //* MESES TEMÁTICOS *//
- //* JANEIRO BRANCO: TEMÁTICA 01 *//
-//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   //* MÊS TEMÁTICO: JANEIRO BRANCO *//
+ //* JANEIRO BRANCO: TEMÁTICA DO MÊS *//
+//* JANEIRO BRANCO: CONTEÚDO 01 - substitua o texto provisório pelo conteúdo real. *//
    {
       id: "janeiro-branco-01",
       area: "janeiro-branco",
@@ -824,9 +821,9 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
-   //* MESES TEMÁTICOS *//
- //* JANEIRO BRANCO: TEMÁTICA 02 *//
-//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   //* MÊS TEMÁTICO: JANEIRO BRANCO  *//
+ //* JANEIRO BRANCO: TEMÁTICA DO MÊS  *//
+//* JANEIRO BRANCO: CONTEÚDO 02 - substitua o texto provisório pelo conteúdo real  *//
    
     {
       id: "janeiro-branco-02",
@@ -847,9 +844,9 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
-   //* MESES TEMÁTICOS *//
- //* JANEIRO BRANCO: TEMÁTICA 03 *//
-//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   //* MÊS TEMÁTICO: JANEIRO BRANCO *//
+ //* JANEIRO BRANCO: TEMÁTICA DO MÊS *//
+//* JANEIRO BRANCO: CONTEÚDO 03 - substitua o texto provisório pelo conteúdo real  *//
    
    {
       id: "janeiro-branco-03",
@@ -870,9 +867,9 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
-   //* MESES TEMÁTICOS *//
- //* JANEIRO BRANCO: TEMÁTICA 04 *//
-//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+   //* MÊS TEMÁTICO: JANEIRO BRANCO *//
+ //* JANEIRO BRANCO: TEMÁTICA DO MÊS *//
+//* JANEIRO BRANCO: CONTEÚDO 04 - substitua o texto provisório pelo conteúdo real. *//
    
    {
       id: "janeiro-branco-04",
@@ -893,9 +890,9 @@ const CONTEUDOS = [
       imagemFonte: ""
    },
 
-  //* MESES TEMÁTICOS *//
+  //* MÊS TEMÁTICO *//
  //* JANEIRO BRANCO: MATERIAL INFORMATIVO EM FORMATO PDF *//
-//* JANEIRO BRANCO: CONTEÚDO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+//* MATERIAL EM PDF - 05: faça a nomeação correta do arquivo para o upload funcionar. *//
    
    {
       id: "janeiro-branco-cartilha",
@@ -907,8 +904,8 @@ const CONTEUDOS = [
       autor: "PET-Saúde Digital - GAT-01"
    },
 
-  //* EDUCAÇÃO EM SAÚDE *//
- //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+  //* EDUCAÇÃO EM SAÚDE: ALIMENTAÇÃO SAUDÁVEL *//
+ //* CONTEÚDO EDUCATIVO - substitua o texto provisório pelo conteúdo real. *//
 //* BLOCO ALIMENTAÇÃO SAUDÁVEL - MÊS: JANEIRO *//
   {
      id: "janeiro-alimentacao01",
@@ -940,9 +937,9 @@ const CONTEUDOS = [
    categoria: "alimentacao02",
    titulo: "Tematica02",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
       
@@ -961,9 +958,9 @@ const CONTEUDOS = [
    categoria: "alimentacao03",
    titulo: "Tematica03",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
 
@@ -986,8 +983,8 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
    
-  //* EDUCAÇÃO EM SAÚDE *//
- //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+  //* EDUCAÇÃO EM SAÚDE: ATIVIDADE FÍSICA *//
+ //* CONTEÚDO EDUCATIVO - substitua o texto provisório pelo conteúdo real.*//
 //* BLOCO ATIVIDADE FÍSICA - MÊS: JANEIRO*//
    
 {
@@ -997,10 +994,10 @@ const CONTEUDOS = [
      categoria: "fisica01",
      titulo: "Tematica04",
      texto: [
-         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-         "Não deixe os textos de exemplo no ar.",
-         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-         "Ao fazer qualquer publicação informe os dados requisitados.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
      ],
    
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
@@ -1017,9 +1014,9 @@ const CONTEUDOS = [
    categoria: "fisica02",
    titulo: "Tematica05",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
       
@@ -1038,9 +1035,9 @@ const CONTEUDOS = [
    categoria: "fisica03",
    titulo: "Tematica06",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
 
@@ -1063,8 +1060,8 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
-  //* EDUCAÇÃO EM SAÚDE *//
- //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+  //* EDUCAÇÃO EM SAÚDE: AUTOCUIDADO E HIGIENE*//
+ //* CONTEÚDO EDUCATIVO - substitua o texto provisório pelo conteúdo real. *//
 //* BLOCO AUTOCUIDADO E HIGIENE - MÊS: JANEIRO *//
 
 {
@@ -1074,10 +1071,10 @@ const CONTEUDOS = [
      categoria: "autocuidado01",
      titulo: "Tematica07",
      texto: [
-         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-         "Não deixe os textos de exemplo no ar.",
-         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-         "Ao fazer qualquer publicação informe os dados requisitados.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
      ],
    
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
@@ -1094,9 +1091,9 @@ const CONTEUDOS = [
    categoria: "autocuidado02",
    titulo: "Tematica08",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
       
@@ -1115,9 +1112,9 @@ const CONTEUDOS = [
    categoria: "autocuidado03",
    titulo: "Tematica09",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
 
@@ -1140,85 +1137,8 @@ const CONTEUDOS = [
    autor: "PET-SAÚDE DIGITAL: GAT-01"
 },
 
-  //* EDUCAÇÃO EM SAÚDE *//
- //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
-//* BLOCO EDUCAÇÃO EM SAÚDE - MÊS: JANEIRO *//
-   
-{
-     id: "janeiro-educacao01",
-     area: "educacao-em-saude",
-     mes: 1,
-     categoria: "educacao01",
-     titulo: "Tematica10",
-     texto: [
-         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-         "Não deixe os textos de exemplo no ar.",
-         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-         "Ao fazer qualquer publicação informe os dados requisitados.",
-     ],
-   
-    autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
-    linkFonte: "ceatox.com.br",
-    imagem: "",
-    imagemAlt: "",
-    imagemFonte: ""
-  },
-
-{
-   id: "janeiro-educacao02",
-   area: "educacao-em-saude",
-   mes: 1,
-   categoria: "educacao02",
-   titulo: "Tematica11",
-   texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-      "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-      "Ao fazer qualquer publicação informe os dados requisitados.",
-   ],
-      
-   autor: "NOME DO AUTOR",
-   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
-   linkFonte: "CONTEUDO.COM.BR",
-   imagem: "",
-   imagemAlt: "",
-   imagemFonte: ""
-},
-
-{
-   id: "janeiro-educacao03",
-   area: "educacao-em-saude",
-   mes: 1,
-   categoria: "educacao03",
-   titulo: "Tematica12",
-   texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-      "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-      "Ao fazer qualquer publicação informe os dados requisitados.",
-   ],
-
-   autor: "NOME DO AUTOR",
-   fontes: "NOME DO SITE PESQUISADO OU NOME DO AUTOR DA PUBLICAÇÃO PESQUISADA",
-   linkFonte: "CONTEUDO.COM.BR",
-   imagem: "",
-   imagemAlt: "",
-   imagemFonte: ""
-},
-
-{
-   id: "janeiro-educacao-cartilha01",
-   area: "educacao-em-saude",
-   mes: 1,
-   categoria: "cartilhas",
-   titulo: "TESTE04 PARA VERIFICAR A PUBLICAÇÃO DE CONTEÚDO",
-   tipo: "pdf",
-   arquivo: "conteudos/janeiro-cartilha-saude-digital.pdf",
-   autor: "PET-SAÚDE DIGITAL: GAT-01"
-},
-
-  //* EDUCAÇÃO EM SAÚDE *//
- //* CONTEÚDO EDUCATIVO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+  //* EDUCAÇÃO EM SAÚDE: SAÚDE DIGITAL  *//
+ //* CONTEÚDO EDUCATIVO - substitua o texto provisório pelo conteúdo real.*//
 //* BLOCO SAÚDE DIGITAL - MÊS: JANEIRO *//
 
 {
@@ -1228,10 +1148,10 @@ const CONTEUDOS = [
      categoria: "sdigital01",
      titulo: "Tematica13",
      texto: [
-         "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
-         "Não deixe os textos de exemplo no ar.",
-         "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
-         "Ao fazer qualquer publicação informe os dados requisitados.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
+      "Não deixe os textos de exemplo no ar.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Ao fazer qualquer publicação informe os dados requisitados.",
      ],
    
     autor: "Bruno Ribeiro - Rede de Computadores - IESPES",
@@ -1248,9 +1168,9 @@ const CONTEUDOS = [
    categoria: "sdigital02",
    titulo: "Tematica14",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
       
@@ -1269,9 +1189,9 @@ const CONTEUDOS = [
    categoria: "sdigital03",
    titulo: "Tematica15",
    texto: [
-      "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
+      "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
-      "Enquanro não houver conteúdo, o botão fica cinza, e isso é o esperado.",
+      "Enquanto não houver conteúdo, o botão fica cinza, e isso é o esperado.",
       "Ao fazer qualquer publicação informe os dados requisitados.",
    ],
 
@@ -1295,7 +1215,7 @@ const CONTEUDOS = [
 },
 
   //* SOBRE O PROJETO *//
- //* CONTEÚDO DE APRESENTAÇÃO - EXEMPLO de texto: substitua pelo conteúdo real ou apague este bloco. *//
+ //* CONTEÚDO DE APRESENTAÇÃO - substitua o texto provisório pelo conteúdo real. *//
 
 {
    imagem: "",
