@@ -805,7 +805,7 @@ const CONTEUDOS = [
    {
       id: "janeiro-branco-01",
       area: "janeiro-branco",
-      categoria: "tema01",
+      categoria: "Saúde Mental-01",
       titulo: "O que é e qual é a importância da campanha?",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -828,7 +828,7 @@ const CONTEUDOS = [
     {
       id: "janeiro-branco-02",
       area: "janeiro-branco",
-      categoria: "Saúde Mental",
+      categoria: "Saúde Mental-02",
       titulo: "Sinais de Alerta",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -851,7 +851,7 @@ const CONTEUDOS = [
    {
       id: "janeiro-branco-03",
       area: "janeiro-branco",
-      categoria: "Saúde Mental",
+      categoria: "Saúde Mental-03",
       titulo: "Práticas de Cuidado",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -874,7 +874,7 @@ const CONTEUDOS = [
    {
       id: "janeiro-branco-04",
       area: "janeiro-branco",
-      categoria: "Saúde Mental",
+      categoria: "Saúde Mental-04",
       titulo: "Como buscar ajuda?",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
