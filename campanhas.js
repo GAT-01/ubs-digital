@@ -22,10 +22,10 @@
    ===================================================================== */
 
 const TEMAS_PADRAO = [
-  { chave:"tema01", nome:"O que é e qual é a importância da campanha?" },
-  { chave:"tema02", nome:"Sinais de alerta" },
-  { chave:"tema03", nome:"Práticas de cuidado" },
-  { chave:"tema04", nome:"Como buscar ajuda?" }
+  { chave:"tema-01", nome:"O que é e qual é a importância da campanha?" },
+  { chave:"tema-02", nome:"Sinais de alerta" },
+  { chave:"tema-03", nome:"Práticas de cuidado" },
+  { chave:"tema-04", nome:"Como buscar ajuda?" }
 ];
 
 const CAMPANHAS_INFO = {
