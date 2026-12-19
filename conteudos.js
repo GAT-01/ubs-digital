@@ -899,7 +899,7 @@ const CONTEUDOS = [
       area: "janeiro-branco",
       categoria: "cartilhas",
       tipo: "pdf",
-      titulo: "titulo da cartilha",
+      titulo: "Titulo da cartilha",
       arquivo: "conteudos/janeiro-branco-cartilha.pdf",
       autor: "PET-Saúde Digital - GAT-01"
    },
