@@ -180,8 +180,8 @@ function desenhar(){
     for (let i = tematicas.length; i < 3; i++) html.push(vazio("Temática a definir", "", futuro));
   }
 
-  if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, "Cartilha Educativa")));
-  else html.push(vazio("Cartilha Educativa", "", futuro));
+  if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, "Material em PDF")));
+  else html.push(vazio("Material em PDF", "", futuro));
 
   document.getElementById("bloco").innerHTML =
     `<h2>${NOMES_MESES[mesSel - 1]}${mesSel === mesAtual ? '<span class="selo">Mês atual</span>' : ""}</h2>
