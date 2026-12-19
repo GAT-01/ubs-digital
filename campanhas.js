@@ -30,7 +30,7 @@ const TEMAS_PADRAO = [
 
 const CAMPANHAS_INFO = {
   "janeiro-branco": {
-    nome:"Janeiro Branco: Saúde Mental", icone:"🤍", mes:1,
+    nome:"Janeiro Branco", icone:"🤍", mes:1,
     descricao:"Quem cuida da mente, cuida da vida.",
     campanha:"Mês de conscientização sobre Saúde Mental e Emocional",
     frases:["Quem cuida da mente, cuida da vida!", "Saúde mental não é tarefa para uma pessoa só!"]
@@ -38,7 +38,7 @@ const CAMPANHAS_INFO = {
   "fevereiro-laranja": {
     nome:"Fevereiro Laranja", icone:"🧡", mes:2,
     descricao:"Conscientização sobre a leucemia e a doação de medula óssea.",
-    campanha:"Mês de conscientização sobre a Leucemia e a doação de medula óssea",
+    campanha:"Mês de conscientização sobre a Leucemia e a Doação de Medula Óssea",
     frases:["Informação salva vidas!", "Quanto mais cedo o diagnóstico, maiores as chances de cura."]
   },
   "marco-lilas": {
