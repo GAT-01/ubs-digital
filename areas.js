@@ -19,9 +19,9 @@ const AREAS_INFO = {
       nome:"Alimentação Saudável",  icone:"🥗",
       descricao:"Hábitos alimentares para melhor qualidade de vida.",
       tematicas:[
-         { chave:"alimentacao01",     nome:"tematica01" },
-         { chave:"alimentacao02",     nome:"tematica02" },
-         { chave:"alimentacao03",     nome:"tematica03" }
+         { chave:"alimentacao-01",     nome:"tematica-01" },
+         { chave:"alimentacao-02",     nome:"tematica-02" },
+         { chave:"alimentacao-03",     nome:"tematica-03" }
       ]
    },
    
@@ -29,9 +29,9 @@ const AREAS_INFO = {
      nome:"Atividade Física",      icone:"🏃",
      descricao:"Movimente-se para viver melhor.",
      tematicas:[
-         { chave:"fisica01",     nome:"tematica04" },
-         { chave:"fisica02",     nome:"tematica05" },
-         { chave:"fisica03",     nome:"tematica06" }
+         { chave:"fisica-01",     nome:"tematica-04" },
+         { chave:"fisica-02",     nome:"tematica-05" },
+         { chave:"fisica-03",     nome:"tematica-06" }
       ]
    },
    
@@ -39,9 +39,9 @@ const AREAS_INFO = {
      nome:"Autocuidado e Higiene", icone:"🧼",
      descricao:"Práticas simples que fazem diferença na saúde.",
      tematicas:[
-         { chave:"autocuidado01",     nome:"tematica07" },
-         { chave:"autocuidado02",     nome:"tematica08" },
-         { chave:"autocuidado03",     nome:"tematica09" }
+         { chave:"autocuidado-01",     nome:"tematica-07" },
+         { chave:"autocuidado-02",     nome:"tematica-08" },
+         { chave:"autocuidado-03",     nome:"tematica-09" }
       ]
    },
 
@@ -49,9 +49,9 @@ const AREAS_INFO = {
      nome:"Educação em Saúde", icone:"📚",
      descricao:"Conteúdos educativos para toda a comunidade.",
      tematicas:[
-         { chave:"educacao01",     nome:"tematica10" },
-         { chave:"educacao02",     nome:"tematica11" },
-         { chave:"educacao03",     nome:"tematica12" },
+         { chave:"educacao-01",     nome:"tematica-10" },
+         { chave:"educacao-02",     nome:"tematica-11" },
+         { chave:"educacao-03",     nome:"tematica-12" },
     ]
   },
 
@@ -59,9 +59,9 @@ const AREAS_INFO = {
      nome:"Saúde Digital", icone:"💻",
      descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
      tematicas:[
-         { chave:"sdigital01",     nome:"tematica13" },
-         { chave:"sdigital02",     nome:"tematica14" },
-         { chave:"sdigital03",     nome:"tematica15" }
+         { chave:"sdigital-01",     nome:"tematica-13" },
+         { chave:"sdigital-02",     nome:"tematica-14" },
+         { chave:"sdigital-03",     nome:"tematica-15" }
     ]
   }
 
