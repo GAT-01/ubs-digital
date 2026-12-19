@@ -828,7 +828,7 @@ const CONTEUDOS = [
     {
       id: "janeiro-branco-02",
       area: "janeiro-branco",
-      categoria: "tema02",
+      categoria: "Saúde Mental",
       titulo: "Sinais de Alerta",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -851,7 +851,7 @@ const CONTEUDOS = [
    {
       id: "janeiro-branco-03",
       area: "janeiro-branco",
-      categoria: "tema03",
+      categoria: "Saúde Mental",
       titulo: "Práticas de Cuidado",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -874,7 +874,7 @@ const CONTEUDOS = [
    {
       id: "janeiro-branco-04",
       area: "janeiro-branco",
-      categoria: "tema04",
+      categoria: "Saúde Mental",
       titulo: "Como buscar ajuda?",
       texto: [
       "Só publique um bloco qundo o conteúdo estiver pronto e revisado.",
@@ -908,11 +908,11 @@ const CONTEUDOS = [
  //* CONTEÚDO EDUCATIVO - substitua o texto provisório pelo conteúdo real. *//
 //* BLOCO ALIMENTAÇÃO SAUDÁVEL - MÊS: JANEIRO *//
   {
-     id: "janeiro-alimentacao01",
+     id: "janeiro-alimentaca-o01",
      area: "alimentacao-saudavel",
      mes: 1,
-     categoria: "alimentacao01",
-     titulo: "Tematica01",
+     categoria: "alimentacao-01",
+     titulo: "Tematica-01",
      texto: [
     "Para encontrar informações confiáveis em saúde e evitar crenças falsas",
     "é essencial seguir um processo de verificação rigoroso. Aqui estão algumas dicas práticas:",
@@ -931,11 +931,11 @@ const CONTEUDOS = [
   },
 
 {
-   id: "janeiro-alimentacao02",
+   id: "janeiro-alimentacao-02",
    area: "alimentacao-saudavel",
    mes: 1,
-   categoria: "alimentacao02",
-   titulo: "Tematica02",
+   categoria: "alimentacao-02",
+   titulo: "Tematica-02",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -952,10 +952,10 @@ const CONTEUDOS = [
 },
 
 {
-   id: "janeiro-alimentacao03",
+   id: "janeiro-alimentacao-03",
    area: "alimentacao-saudavel",
    mes: 1,
-   categoria: "alimentacao03",
+   categoria: "alimentacao-03",
    titulo: "Tematica03",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
