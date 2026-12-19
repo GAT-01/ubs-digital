@@ -31,7 +31,7 @@ const TEMAS_PADRAO = [
 const CAMPANHAS_INFO = {
   "janeiro-branco": {
     nome:"Janeiro Branco", icone:"🤍", mes:1,
-    descricao:"Quem cuida da mente, cuida da vida.",
+    descricao:"Quem cuida da mente, cuida da VIDA.",
     campanha:"Mês de conscientização sobre Saúde Mental e Emocional",
     frases:["Quem cuida da mente, cuida da vida!", "Saúde mental não é tarefa para uma pessoa só!"]
   },
