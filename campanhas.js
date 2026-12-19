@@ -22,7 +22,7 @@
    ===================================================================== */
 
 const TEMAS_PADRAO = [
-  { chave:"tema01", nome:"Conteúdo 01" },
+  { chave:"tema01" },
   { chave:"tema02", nome:"Conteúdo 02" },
   { chave:"tema03", nome:"Conteúdo 03" },
   { chave:"tema04", nome:"Conteúdo 04" }
