@@ -111,7 +111,7 @@ if (!c) {
   const temas = ehServ ? temasDoServico(codArea)
     : (ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []));
   const tema = temas.find(t => t.chave === c.categoria);
-  const nomeCartilha = ehServ ? NOME_PDF_SERVICO : "Cartilha Educativa";
+  const nomeCartilha = ehServ ? NOME_PDF_SERVICO : "Material em PDF";
   const nomeTema = ehCartilha(c) ? nomeCartilha : (tema ? tema.nome : "Temática");
   const rotulo = ehSobre
     ? "Sobre o Projeto"
