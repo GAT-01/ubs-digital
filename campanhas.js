@@ -22,7 +22,7 @@
    ===================================================================== */
 
 const TEMAS_PADRAO = [
-  { chave:"tema01", nome:"O que é e qual é a importância da campanha?" },
+  { chave:"tema01", nome:"Saúde Mental" },
   { chave:"tema02", nome:"Sinais de alerta" },
   { chave:"tema03", nome:"Práticas de cuidado" },
   { chave:"tema04", nome:"Como buscar ajuda?" }
