@@ -51,7 +51,7 @@ const CONTEUDOS = [
    {
     id: "vacinacao-01",
     area: "vacinacao",
-    categoria: "tema01",
+    categoria: "Categoria-01",
     titulo: "Vacinação: conteúdo 01",
     texto: [
       "Texto provisório. Substitua pelo conteúdo real e revisado.",
