@@ -22,10 +22,10 @@
    ===================================================================== */
 
 const TEMAS_PADRAO = [
-  { chave:"tema01", nome:"Saúde Mental" },
-  { chave:"tema02", nome:"Sinais de alerta" },
-  { chave:"tema03", nome:"Práticas de cuidado" },
-  { chave:"tema04", nome:"Como buscar ajuda?" }
+  { chave:"tema01", nome:"Conteúdo 01" },
+  { chave:"tema02", nome:"Conteúdo 02" },
+  { chave:"tema03", nome:"Conteúdo 03" },
+  { chave:"tema04", nome:"Conteúdo 04??" }
 ];
 
 const CAMPANHAS_INFO = {
