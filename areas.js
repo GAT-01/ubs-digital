@@ -45,23 +45,13 @@ const AREAS_INFO = {
       ]
    },
 
-  "educacao-em-saude": {
-     nome:"Educação em Saúde", icone:"📚",
-     descricao:"Conteúdos educativos para toda a comunidade.",
-     tematicas:[
-         { chave:"educacao-01",     nome:"tematica-10" },
-         { chave:"educacao-02",     nome:"tematica-11" },
-         { chave:"educacao-03",     nome:"tematica-12" },
-    ]
-  },
-
   "saude-digital": {
      nome:"Saúde Digital", icone:"💻",
      descricao:"Como encontrar e usar informações e serviços de saúde na internet com segurança.",
      tematicas:[
-         { chave:"sdigital-01",     nome:"tematica-13" },
-         { chave:"sdigital-02",     nome:"tematica-14" },
-         { chave:"sdigital-03",     nome:"tematica-15" }
+         { chave:"sdigital-01",     nome:"tematica-10" },
+         { chave:"sdigital-02",     nome:"tematica-11" },
+         { chave:"sdigital-03",     nome:"tematica-12" }
     ]
   }
 
