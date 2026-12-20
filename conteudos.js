@@ -912,7 +912,7 @@ const CONTEUDOS = [
      area: "alimentacao-saudavel",
      mes: 1,
      categoria: "alimentacao-01",
-     titulo: "Título do Conteúdo-01",
+     titulo: "Tematica01",
      texto: [
     "Para encontrar informações confiáveis em saúde e evitar crenças falsas",
     "é essencial seguir um processo de verificação rigoroso. Aqui estão algumas dicas práticas:",
@@ -935,7 +935,7 @@ const CONTEUDOS = [
    area: "alimentacao-saudavel",
    mes: 1,
    categoria: "alimentacao-02",
-   titulo: "Título do Conteúdo-02",
+   titulo: "Tematica02",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -956,7 +956,7 @@ const CONTEUDOS = [
    area: "alimentacao-saudavel",
    mes: 1,
    categoria: "alimentacao-03",
-   titulo: "Título do Conteúdo-03",
+   titulo: "Tematica03",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -992,7 +992,7 @@ const CONTEUDOS = [
      area: "atividade-fisica",
      mes: 1,
      categoria: "fisica01",
-     titulo: "TTítulo do Conteúdo-04",
+     titulo: "Tematica04",
      texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1012,7 +1012,7 @@ const CONTEUDOS = [
    area: "atividade-fisica",
    mes: 1,
    categoria: "fisica02",
-   titulo: "Título do Conteúdo-05",
+   titulo: "Tematica05",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1033,7 +1033,7 @@ const CONTEUDOS = [
    area: "atividade-fisica",
    mes: 1,
    categoria: "fisica03",
-   titulo: "Título do Conteúdo-06",
+   titulo: "Tematica06",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1069,7 +1069,7 @@ const CONTEUDOS = [
      area: "autocuidado-higiene",
      mes: 1,
      categoria: "autocuidado01",
-     titulo: "Título do Conteúdo-07",
+     titulo: "Tematica07",
      texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1089,7 +1089,7 @@ const CONTEUDOS = [
    area: "autocuidado-higiene",
    mes: 1,
    categoria: "autocuidado02",
-   titulo: "Título do Conteúdo-08",
+   titulo: "Tematica08",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1110,7 +1110,7 @@ const CONTEUDOS = [
    area: "autocuidado-higiene",
    mes: 1,
    categoria: "autocuidado03",
-   titulo: "Título do Conteúdo-09",
+   titulo: "Tematica09",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1146,7 +1146,7 @@ const CONTEUDOS = [
      area: "saude-digital",
      mes: 1,
      categoria: "sdigital01",
-     titulo: "Título do Conteúdo-13",
+     titulo: "Tematica10",
      texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1166,7 +1166,7 @@ const CONTEUDOS = [
    area: "saude-digital",
    mes: 1,
    categoria: "sdigital02",
-   titulo: "Título do Conteúdo-14",
+   titulo: "Tematica11",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
@@ -1187,7 +1187,7 @@ const CONTEUDOS = [
    area: "saude-digital",
    mes: 1,
    categoria: "sdigital03",
-   titulo: "Título do Conteúdo-15",
+   titulo: "Tematica12",
    texto: [
       "Só publique um bloco quando o conteúdo estiver pronto e revisado.",
       "Não deixe os textos de exemplo no ar.",
