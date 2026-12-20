@@ -99,8 +99,9 @@ window.addEventListener("error", function(e){
 })();
 </script>
 <script>
+const norm = s => String(s == null ? "" : s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-const ehCartilha = c => c.categoria === "cartilhas" || c.categoria === "cartilha" || c.tipo === "pdf";
+const ehCartilha = c => c.tipo === "pdf" || ["cartilhas", "cartilha"].includes(norm(c.categoria));
 
 const codigo = new URLSearchParams(location.search).get("s");
 const info = SERVICOS_INFO[codigo];
@@ -126,20 +127,20 @@ if (!info) {
   document.getElementById("titulo").textContent = info.icone + " " + info.nome;
   document.getElementById("descricao").textContent = info.descricao || "";
 
-  const doMes = CONTEUDOS.filter(c => c.area === codigo);
+  const doMes = CONTEUDOS.filter(c => norm(c.area) === norm(codigo));
   const cartilhas = doMes.filter(ehCartilha);
   const tematicas = doMes.filter(c => !ehCartilha(c));
   const temas = temasDoServico(codigo);
   const html = [];
 
   temas.forEach(t => {
-    const lista = tematicas.filter(c => c.categoria === t.chave);
+    const lista = tematicas.filter(c => norm(c.categoria) === norm(t.chave));
     if (lista.length) lista.forEach(c => html.push(botao(c, t.nome)));
     else html.push(vazio(t.nome));
   });
   /* Conteúdos cuja categoria não bate com nenhum botão continuam visíveis */
-  const chaves = temas.map(t => t.chave);
-  tematicas.filter(c => !chaves.includes(c.categoria)).forEach(c => html.push(botao(c, "Conteúdo")));
+  const chaves = temas.map(t => norm(t.chave));
+  tematicas.filter(c => !chaves.includes(norm(c.categoria))).forEach(c => html.push(botao(c, "Conteúdo")));
 
   if (cartilhas.length) cartilhas.forEach(c => html.push(botao(c, NOME_PDF_SERVICO)));
   else html.push(vazio(NOME_PDF_SERVICO));
