@@ -89,8 +89,9 @@ window.addEventListener("error", function(e){
 </script>
 <script>
 const NOMES_MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+const norm = s => String(s == null ? "" : s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const areaDe = c => c.area || "saude-digital";
-const ehCartilha = c => c.categoria === "cartilhas" || c.categoria === "cartilha" || c.tipo === "pdf";
+const ehCartilha = c => c.tipo === "pdf" || ["cartilhas", "cartilha"].includes(norm(c.categoria));
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
 const id = new URLSearchParams(location.search).get("id");
@@ -110,7 +111,7 @@ if (!c) {
     : (ehServ ? SERVICOS_INFO[codArea] : (ehCamp ? CAMPANHAS_INFO[codArea] : AREAS_INFO[codArea]));
   const temas = ehServ ? temasDoServico(codArea)
     : (ehCamp ? temasDaCampanha(codArea) : ((areaInfo && areaInfo.tematicas) || []));
-  const tema = temas.find(t => t.chave === c.categoria);
+  const tema = temas.find(t => norm(t.chave) === norm(c.categoria));
   const nomeCartilha = ehServ ? NOME_PDF_SERVICO : "Material em PDF";
   const nomeTema = ehCartilha(c) ? nomeCartilha : (tema ? tema.nome : "Temática");
   const rotulo = ehSobre
