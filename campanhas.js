@@ -84,7 +84,7 @@ const CAMPANHAS_INFO = {
     frases:["Falar é a melhor solução!", "Você não está sozinho: ligue 188 (CVV) ou procure a UBS."]
   },
   "outubro-rosa": {
-    nome:"Outubro Rosa", icone:"💗", mes:10,
+    nome:"Outubro Rosa", icone:"🩷", mes:10,
     descricao:"Prevenção do câncer de mama.",
     campanha:"Mês de conscientização sobre a Prevenção do Câncer de Mama",
     frases:["Detectar cedo aumenta as chances de cura!", "Converse com a equipe da UBS sobre os exames."]
