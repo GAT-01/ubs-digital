@@ -31,13 +31,13 @@ const TEMAS_PADRAO = [
 const CAMPANHAS_INFO = {
   "janeiro-branco": {
     nome:"Janeiro Branco", icone:"🤍", mes:1,
-    descricao:"Conscientização sobre Saúde Mental e Emocional",
+    descricao:"Conscientização Sobre Saúde Mental e Emocional",
     campanha:"Mês de conscientização sobre Saúde Mental e Emocional",
     frases:["Quem cuida da mente, cuida da vida!", "Saúde mental não é tarefa para uma pessoa só!"]
   },
   "fevereiro-laranja": {
     nome:"Fevereiro Laranja", icone:"🧡", mes:2,
-    descricao:"Conscientização sobre a Leucemia e a Doação de Medula Óssea.",
+    descricao:"Conscientização Sobre a Leucemia e a Doação de Medula Óssea.",
     campanha:"Mês de conscientização sobre a Leucemia e a Doação de Medula Óssea",
     frases:["Informação salva vidas!", "Quanto mais cedo o diagnóstico, maiores as chances de cura."]
   },
@@ -49,7 +49,7 @@ const CAMPANHAS_INFO = {
   },
   "abril-verde": {
     nome:"Abril Verde", icone:"💚", mes:4,
-    descricao:"Segurança e saúde no Trabalho.",
+    descricao:"Segurança e Saúde no Trabalho.",
     campanha:"Mês de conscientização sobre Segurança e Saúde no Trabalho",
     frases:["Trabalho seguro é trabalho com saúde!", "Prevenir acidentes é responsabilidade de todos."]
   },
@@ -85,13 +85,13 @@ const CAMPANHAS_INFO = {
   },
   "outubro-rosa": {
     nome:"Outubro Rosa", icone:"🩷", mes:10,
-    descricao:"Prevenção do câncer de mama.",
+    descricao:"Prevenção do Câncer de Mama.",
     campanha:"Mês de conscientização sobre a Prevenção do Câncer de Mama",
     frases:["Detectar cedo aumenta as chances de cura!", "Converse com a equipe da UBS sobre os exames."]
   },
   "novembro-azul": {
     nome:"Novembro Azul", icone:"💙", mes:11,
-    descricao:"Saúde do homem.",
+    descricao:"Saúde do Homem.",
     campanha:"Mês de conscientização sobre a Saúde do Homem",
     frases:["Homem que se cuida vive mais e melhor!", "Procure a UBS e converse sobre a sua saúde."]
   },
